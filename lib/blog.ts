@@ -101,6 +101,7 @@ export const blogPosts: BlogPost[] = [
       { label: "Quantity Takeoff Services", href: "/services/quantity-takeoff/", note: "Measured quantities with marked plans you can audit." },
       { label: "Samples", href: "/samples/", note: "See the format a checked takeoff arrives in." },
       { label: "Scope and Deliverables Planner", href: "/tools/scope-planner/", note: "Plan what to order before you send drawings." },
+      { label: "BOQ Mistakes That Cost Tenders", href: "/blog/boq-mistakes-that-cost-tenders/", note: "Bill errors that lose tenders, and how to catch them early." },
     ],
   },
   {
@@ -175,6 +176,7 @@ export const blogPosts: BlogPost[] = [
       { label: "Get a Quote", href: "/get-a-quote/", note: "How the fixed written quote process works." },
       { label: "Pricing", href: "/pricing/", note: "What drives the fee for estimating work." },
       { label: "Scope and Deliverables Planner", href: "/tools/scope-planner/", note: "Build your sending checklist in two minutes." },
+      { label: "BOQ Mistakes That Cost Tenders", href: "/blog/boq-mistakes-that-cost-tenders/", note: "Bill errors that lose tenders, and how to catch them early." },
     ],
   },
   {

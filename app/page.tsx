@@ -58,8 +58,9 @@ export const metadata: Metadata = {
     url: "https://lindenestimating.com/",
     siteName: "Linden Estimating",
     type: "website",
+    images: [{ url: "https://lindenestimating.com/images/home-hero.jpg", alt: "Estimating services for contractors - estimator reviewing construction drawings" }],
   },
-  twitter: { card: "summary", title: homeMeta.title, description: homeMeta.description },
+  twitter: { card: "summary_large_image", title: homeMeta.title, description: homeMeta.description, images: ["https://lindenestimating.com/images/home-hero.jpg"] },
   robots: { index: true, follow: true },
 };
 const services = [
@@ -428,7 +429,7 @@ export default function HomePage() {
 
       <section className="cta-photo">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className="bg" src="/images/home-cta.jpg" alt="" width={1920} height={900} loading="lazy" aria-hidden="true" />
+        <img className="bg" src="/images/home-cta.jpg" alt="Contractor reviewing an estimate before a bid deadline" width={1920} height={900} loading="lazy" aria-hidden="true" />
         <div className="shade" aria-hidden="true" />
         <div className="container">
           <div className="cta-inner cta-left">

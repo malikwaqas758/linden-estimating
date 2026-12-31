@@ -284,7 +284,7 @@ tbody tr:nth-child(even) { background: #faf7f1; }
 .footer-brand p { font-size: 15px; margin: 16px 0 20px; max-width: 300px; line-height: 1.65; }
 .footer-brand .logo-name { color: #fff; }
 .footer-brand .logo-tag { color: #7e97ad; }
-.footer-col h4 { color: #fff; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 18px; font-family: var(--font-body), sans-serif; }
+.footer-col h2 { color: #fff; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 18px; font-family: var(--font-body), sans-serif; }
 .footer-col ul { list-style: none; display: grid; gap: 11px; font-size: 15px; }
 .footer-col a { color: #a9bfd3; }
 .footer-col a:hover { color: var(--copper-soft); }

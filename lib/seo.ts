@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import type { PageContent } from "./types";
+import { pageImages } from "./images";
 
 export const SITE = "https://lindenestimating.com";
 export const EMAIL = "info@lindenestimating.com";
@@ -16,8 +17,14 @@ export function pageMetadata(p: PageContent): Metadata {
       url,
       siteName: "Linden Estimating",
       type: "website",
+      images: [{ url: SITE + (pageImages[p.slug]?.hero || "/images/home-hero.jpg"), alt: pageImages[p.slug]?.heroAlt || "Linden Estimating - estimating services for contractors" }],
     },
-    twitter: { card: "summary", title: p.title, description: p.description },
+    twitter: {
+      card: "summary_large_image",
+      title: p.title,
+      description: p.description,
+      images: [SITE + (pageImages[p.slug]?.hero || "/images/home-hero.jpg")],
+    },
     robots: { index: true, follow: true },
   };
 }
@@ -70,3 +77,29 @@ export const websiteJsonLd = {
     "query-input": "required name=search_term_string",
   },
 };
+
+const COUNTRY_AREA: Record<string, string[]> = {
+  us: ["US"], uk: ["GB"], ie: ["IE"], ca: ["CA"], au: ["AU"],
+  ae: ["AE"], sa: ["SA"], qa: ["QA"], nz: ["NZ"], kw: ["KW"], om: ["OM"],
+};
+
+export function serviceJsonLd(p: PageContent) {
+  const seg = p.slug.split("/").filter(Boolean)[0] || "";
+  const isService = ["services", "trades", "for", "projects", "software"].includes(seg) || seg in COUNTRY_AREA;
+  if (!isService) return null;
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: p.h1,
+    description: p.description,
+    url: SITE + p.slug,
+    serviceType: "Construction estimating",
+    provider: {
+      "@type": "Organization",
+      name: "Linden Estimating",
+      url: SITE + "/",
+      email: EMAIL,
+    },
+    areaServed: COUNTRY_AREA[seg] || ["US", "GB", "IE", "CA", "AU", "AE", "SA", "QA", "NZ", "KW", "OM"],
+  };
+}

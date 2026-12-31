@@ -5,7 +5,8 @@ import QuoteForm from "./QuoteForm";
 import Faq from "./Faq";
 import JsonLd from "./JsonLd";
 import AuthorBox from "./AuthorBox";
-import { faqJsonLd, breadcrumbJsonLd } from "@/lib/seo";
+import { faqJsonLd, breadcrumbJsonLd, serviceJsonLd } from "@/lib/seo";
+import { clusterLinks } from "@/lib/cluster-links";
 
 const NON_LANDING = new Set([
   "/about/",
@@ -81,12 +82,16 @@ export default function InnerPage({
   const extras = extraImages[page.slug] || [];
   const landing = !NON_LANDING.has(page.slug);
   const splitImages = [...(images?.content || []), ...extras];
+  const relatedAll = [...page.related, ...(clusterLinks[page.slug] || [])].filter(
+    (r, i, arr) => r.href !== page.slug && arr.findIndex((x) => x.href === r.href) === i
+  );
   const ctaImage = extras[1] || extras[0] || images?.content[0];
 
   return (
     <>
       <JsonLd data={breadcrumbJsonLd(page)} />
       <JsonLd data={faqJsonLd(page)} />
+      <JsonLd data={serviceJsonLd(page)} />
       <section className="page-hero landing-hero">
         {images && (
           // eslint-disable-next-line @next/next/no-img-element
@@ -293,15 +298,15 @@ export default function InnerPage({
 
       {page.slug.startsWith("/guides/") && (<section className="section"><div className="container"><AuthorBox /></div></section>)}
 
-      {landing && page.related.length > 0 && (
+      {landing && relatedAll.length > 0 && (
         <section className="section landing-related">
           <div className="container">
             <div className="section-head rule-head">
               <p className="kicker">Keep exploring</p>
               <h2>Related estimating services</h2>
             </div>
-            <div className={page.related.length === 4 ? "related-cards four" : "related-cards"}>
-              {page.related.map((r) => {
+            <div className={relatedAll.length % 4 === 0 ? "related-cards four" : "related-cards"}>
+              {relatedAll.map((r) => {
                 const rel = pageImages[r.href];
                 return (
                   <article className="service-card" key={r.href + r.label}>

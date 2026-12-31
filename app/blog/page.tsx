@@ -17,6 +17,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [{ url: SITE + "/images/blog-hero.jpg" }],
   },
+  twitter: { card: "summary_large_image", images: [SITE + "/images/blog-hero.jpg"] },
 };
 
 export default function BlogPage() {
