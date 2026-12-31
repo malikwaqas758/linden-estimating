@@ -9,7 +9,7 @@ export const searchIndex: SearchEntry[] = [
     title: p.h1,
     href: p.slug,
     description: p.description,
-    kind: p.slug.startsWith("/services/") ? "Service" : p.slug.startsWith("/trades/") ? "Trade" : "Page",
+    kind: p.slug.startsWith("/services/") ? "Service" : p.slug.startsWith("/trades/") ? "Trade" : p.slug.startsWith("/guides/") ? "Guide" : p.slug.startsWith("/tools/") ? "Tool" : p.slug.startsWith("/software/") ? "Software" : "Page",
   })),
   { title: "Blog - Estimating Guides", href: "/blog/", description: "Practical estimating guides for contractors and subcontractors.", kind: "Blog" },
   ...blogPosts.map((p) => ({ title: p.h1, href: p.slug, description: p.description, kind: "Article" })),

@@ -94,4 +94,71 @@ Every page: primary keyword in SEO title, meta description, H1 (exact or close n
 | /au/quantity-surveying-boq/ | quantity surveying services Australia | No Ahrefs row captured | BOQ Australia; quantity takeoff services 80/KD N/A [AU] | Australia |
 | /tools/estimating-fee-calculator/ | estimating fee calculator | No Ahrefs row captured | takeoff cost calculator (no row) | Worldwide, Tier 1 priority |
 
-Phase 4 gated backlog (Tier 2 countries, city/state, software, remaining country-child matrices) is NOT built and stays gated on enquiry evidence.
+## Phase 4 pages (added 31 Dec 2026 on John order, 61 pages, site total 131)
+
+Count reconciliation: 119-page clustering map complete (Phase 1 18 + Phase 2 24 + Phase 3 16 + Phase 4 61 = 119) plus 12 extra pages outside the map (home, blog hub, 3 blog articles, tools hub, scope planner, about, contact, privacy, terms, disclaimer, cookie policy) = 131 indexable pages in sitemap. Search page is noindex and excluded.
+
+| URL | Primary keyword | Ahrefs vol/KD/CPC | Secondary keywords | Target |
+|---|---|---|---|---|
+| /trades/mechanical-estimating/ | mechanical estimating services | 200 / KD 9 / $6.00 US | mechanical estimating [60 / KD 2 / CPC $3.00 US]; piping estimating services [90 / KD 2 US]; pipework estimating [40 / KD 5 US] | Worldwide, Tier 1 priority |
+| /trades/millwork-joinery-estimating/ | millwork estimating services | 100 / KD 0 / $0.20 US | millwork estimating [60 / KD 1 / CPC $1.80 US]; joinery takeoff [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /trades/demolition-estimating/ | demolition estimating | 150 / KD 0 / $5.00 US | selective demo takeoff [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /trades/landscaping-estimating/ | landscaping estimating services | 70 / KD 0 US | landscape estimating [90 / KD 1 US] | Worldwide, Tier 1 priority |
+| /trades/civil-infrastructure-estimating/ | civil estimating | 70 / KD 5 / $3.00 US | civil construction estimating [70 / KD 1 / CPC $3.50 US]; civil estimating services [no Ahrefs row captured]; infrastructure takeoff [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /trades/glazing-estimating/ | glazing estimating | No Ahrefs row captured | glazing takeoff [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /trades/ceilings-estimating/ | ceilings estimating | No Ahrefs row captured | acoustic ceiling takeoff [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /trades/doors-windows-hardware/ | doors and hardware takeoff | No Ahrefs row captured | division 08 estimating [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /trades/fire-protection-estimating/ | fire protection estimating | No Ahrefs row captured | sprinkler takeoff [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /trades/groundworks-estimating/ | groundworks estimating | No Ahrefs row captured | groundworks BOQ [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /trades/fit-out-estimating/ | fit out estimating | No Ahrefs row captured | interior fit-out takeoff [no Ahrefs row captured]; tenant improvement estimating [no Ahrefs row captured]; retail fit out estimating [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /trades/fence-gutter-estimating/ | fence estimating | 80 / KD 7 US | gutter estimating services [70 / KD 0 US] | Worldwide, Tier 1 priority |
+| /projects/multifamily-estimating/ | multifamily estimating services | No Ahrefs row captured | apartment estimating [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /projects/healthcare-estimating/ | healthcare construction estimating | No Ahrefs row captured | medical office estimating [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /projects/education-estimating/ | education construction estimating | No Ahrefs row captured | school estimating [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /projects/hospitality-estimating/ | hospitality construction estimating | No Ahrefs row captured | hotel estimating [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /for/developers/ | estimating for developers | No Ahrefs row captured | preconstruction estimating for developers [no Ahrefs row captured]; independent estimate for owners [no Ahrefs row captured]; owner bid review [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /for/restoration-contractors/ | restoration estimating services | No Ahrefs row captured | restoration estimating [50 / KD 0 / CPC $4.50 US]; Xactimate for restoration contractors [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /services/quantity-surveying-support/ | quantity surveying support services | No Ahrefs row captured | remote quantity surveying [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /services/bim-quantity-takeoff/ | BIM quantity takeoff services | No Ahrefs row captured | Revit takeoff services [no Ahrefs row captured]; bim cost estimating [70 / KD 0 / CPC $1.80 US] | Worldwide, Tier 1 priority |
+| /software/bluebeam-takeoff-services/ | Bluebeam takeoff services | No Ahrefs row captured | Bluebeam estimating services [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /software/planswift-takeoff-services/ | PlanSwift takeoff services | No Ahrefs row captured | PlanSwift estimating services [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /software/xactimate-estimating/ | Xactimate estimating services | No Ahrefs row captured | Xactimate takeoff services [no Ahrefs row captured]; Xactimate estimating USA [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /software/stack-takeoff-services/ | STACK takeoff services | No Ahrefs row captured | STACK estimating services [no Ahrefs row captured]; On Screen Takeoff services [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /software/ai-takeoff-checking/ | Togal AI takeoff checking | No Ahrefs row captured | Togal.AI takeoff services [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /us/subcontractor-estimating/ | subcontractor estimating services USA | No Ahrefs row captured | None clustered | United States |
+| /us/general-contractor-estimating/ | general contractor estimating USA | No Ahrefs row captured | None clustered | United States |
+| /us/public-bid-estimating/ | public works estimating USA | No Ahrefs row captured | None clustered | United States |
+| /uk/tender-pricing/ | tender pricing UK | No Ahrefs row captured | tender estimating for contractors UK [no Ahrefs row captured] | United Kingdom |
+| /uk/extension-estimating/ | extension estimating UK | No Ahrefs row captured | loft conversion estimating [no Ahrefs row captured]; new build house estimating [no Ahrefs row captured] | United Kingdom |
+| /uk/quantity-surveying-support/ | freelance quantity surveyor estimating support | No Ahrefs row captured | None clustered | United Kingdom |
+| /ca/pricing/ | quantity takeoff Canada CAD | No Ahrefs row captured | construction takeoff pricing Canada [no Ahrefs row captured] | Canada |
+| /ca/subcontractor-takeoff/ | subcontractor takeoff Canada | No Ahrefs row captured | trade takeoff Canada [no Ahrefs row captured] | Canada |
+| /ca/bid-leveling/ | bid leveling Canada | No Ahrefs row captured | scope gap analysis Canada [no Ahrefs row captured] | Canada |
+| /au/quantity-takeoff/ | construction takeoff services Australia | No Ahrefs row captured | quantity takeoff Australia [no Ahrefs row captured] | Australia |
+| /au/residential-estimating/ | residential estimating Australia | No Ahrefs row captured | house takeoff Australia [no Ahrefs row captured] | Australia |
+| /au/commercial-estimating/ | commercial estimating Australia | No Ahrefs row captured | None clustered | Australia |
+| /ie/quantity-surveying-support/ | quantity surveying support Ireland | No Ahrefs row captured | pre contract QS Ireland [no Ahrefs row captured] | Ireland |
+| /ie/extension-renovation-estimating/ | extension estimating Ireland | No Ahrefs row captured | renovation estimating Ireland [no Ahrefs row captured] | Ireland |
+| /ae/ | BOQ preparation services UAE | No Ahrefs row captured | quantity surveying UAE [no Ahrefs row captured]; cost plan estimate UAE [no Ahrefs row captured]; quantity takeoff UAE [no Ahrefs row captured]; MEP BOQ UAE [no Ahrefs row captured]; tender document preparation UAE [no Ahrefs row captured] | UAE |
+| /sa/ | BOQ preparation Saudi Arabia | No Ahrefs row captured | quantity surveying Saudi Arabia [no Ahrefs row captured]; BOQ outsourcing KSA [no Ahrefs row captured]; quantity takeoff Saudi Arabia [no Ahrefs row captured]; MEP BOQ Saudi Arabia [no Ahrefs row captured]; pre tender estimate Saudi Arabia [no Ahrefs row captured] | Saudi Arabia |
+| /qa/ | BOQ preparation Qatar | No Ahrefs row captured | quantity surveying Qatar [no Ahrefs row captured]; quantity takeoff Qatar [no Ahrefs row captured]; QCS BOQ Qatar [no Ahrefs row captured]; civil BOQ Qatar CESMM [no Ahrefs row captured] | Qatar |
+| /nz/ | construction estimating New Zealand | No Ahrefs row captured | quantity surveying NZ [no Ahrefs row captured]; BOQ preparation New Zealand ANZSMM [no Ahrefs row captured]; cost planning NZ [no Ahrefs row captured]; quantity takeoff New Zealand [no Ahrefs row captured] | New Zealand |
+| /kw/ | quantity surveying Kuwait | No Ahrefs row captured | BOQ Kuwait [no Ahrefs row captured]; quantity takeoff Kuwait [no Ahrefs row captured]; tender support Kuwait [no Ahrefs row captured] | Kuwait |
+| /om/ | quantity surveying Oman | No Ahrefs row captured | BOQ Oman [no Ahrefs row captured]; quantity takeoff Oman [no Ahrefs row captured]; tender documents Oman [no Ahrefs row captured] | Oman |
+| /guides/what-is-quantity-takeoff/ | what is a quantity takeoff | No Ahrefs row captured | None clustered | Worldwide, Tier 1 priority |
+| /guides/how-estimating-fees-are-calculated/ | how are estimating fees calculated | No Ahrefs row captured | what drives takeoff price [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /guides/what-to-send-for-a-quote/ | what drawings are needed for a takeoff | No Ahrefs row captured | drawings needed for takeoff [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /guides/bid-checklist/ | construction bid checklist | No Ahrefs row captured | bid day checklist [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /guides/hire-estimator-freelance-agency-in-house/ | hire a construction estimator | No Ahrefs row captured | freelance estimator vs agency [no Ahrefs row captured]; in house vs outsourced estimating [no Ahrefs row captured]; outsourced vs in house estimator cost [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /guides/takeoff-software-vs-service/ | takeoff software vs takeoff service | No Ahrefs row captured | buy software or outsource takeoff [no Ahrefs row captured]; takeoff software compared [no Ahrefs row captured]; best construction takeoff software [no Ahrefs row captured]; construction estimating software [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /guides/csi-divisions-explained/ | CSI MasterFormat divisions explained | No Ahrefs row captured | None clustered | Worldwide, Tier 1 priority |
+| /guides/nrm2-explained/ | NRM2 explained | No Ahrefs row captured | what is NRM2 BOQ [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /guides/arm-ireland-explained/ | ARM4 ARM5 Ireland explained | No Ahrefs row captured | None clustered | Worldwide, Tier 1 priority |
+| /guides/pomi-nrm2-cesmm4/ | POMI vs NRM2 vs CESMM4 | No Ahrefs row captured | None clustered | Worldwide, Tier 1 priority |
+| /guides/anzsmm-explained/ | ASMM ANZSMM explained | No Ahrefs row captured | None clustered | Worldwide, Tier 1 priority |
+| /guides/estimate-accuracy-by-stage/ | preliminary estimate accuracy range | No Ahrefs row captured | estimate class explained [no Ahrefs row captured]; parametric estimating [150 / KD 2 / CPC $0.03 CA] - informational; analogous estimating [150 / KD 3 / CPC $0.03 CA] - informational | Worldwide, Tier 1 priority |
+| /guides/revisions-and-addenda/ | estimating revisions addenda | No Ahrefs row captured | addendum takeoff update [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /trust/confidentiality-nda/ | NDA estimating services | No Ahrefs row captured | confidential takeoff service [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /tools/bid-deadline-planner/ | bid deadline planner | No Ahrefs row captured | takeoff turnaround calculator [no Ahrefs row captured] | Worldwide, Tier 1 priority |
+| /services/consultant-company/ | construction estimating consultants | 150 / KD 0 / $3.50 US | estimating consultant [100 / KD 0 / CPC $3.50 US]; construction estimating consultant [90 / KD 0 / CPC $4.50 US]; construction cost estimating consultants [80 / KD 1 / CPC $4.00 US]; construction cost estimating firms [50 / KD 1 / CPC $4.50 US]; cost estimating companies [40 / KD 0 / CPC $2.00 US] | Worldwide, Tier 1 priority |
+

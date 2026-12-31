@@ -81,6 +81,22 @@ export default function ToolsPage() {
                 <Link href="/tools/estimating-fee-calculator/" className="text-link">Open the calculator</Link>
               </div>
             </article>
+            <article className="blog-card">
+              <Link href="/tools/bid-deadline-planner/" className="blog-card-img">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src="/images/p4-bidplanner-hero.jpg" alt="Bid deadline planner - calendar beside tender drawings" width={1100} height={688} loading="lazy" />
+              </Link>
+              <div className="blog-card-body">
+                <p className="blog-meta">Planner - 1 minute</p>
+                <h2><Link href="/tools/bid-deadline-planner/">Bid Deadline Planner</Link></h2>
+                <p>
+                  Enter your bid date, trades and drawing sheets and get a
+                  milestone timeline that works backwards to the day drawings
+                  need to leave your desk. A planning aid, not a promise.
+                </p>
+                <Link href="/tools/bid-deadline-planner/" className="text-link">Open the planner</Link>
+              </div>
+            </article>
           </div>
           <article className="article" style={{ marginTop: 44 }}>
             <h2>Estimating tools built for scope, not guesswork</h2>

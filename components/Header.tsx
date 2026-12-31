@@ -12,6 +12,9 @@ const services = [
   { label: "Material Takeoff", href: "/services/material-takeoff/", note: "Order-ready material lists" },
   { label: "Preliminary Budget Estimates", href: "/services/preliminary-budget-estimates/", note: "Early-stage cost checks" },
   { label: "Outsourced Estimating", href: "/services/outsourced-estimating/", note: "Overflow estimating capacity" },
+  { label: "Estimating Consultants", href: "/services/consultant-company/", note: "Production, review and advisory support" },
+  { label: "Quantity Surveying Support", href: "/services/quantity-surveying-support/", note: "Remote QS support under your direction" },
+  { label: "BIM Quantity Takeoff", href: "/services/bim-quantity-takeoff/", note: "Model-based quantities, checked" },
 ];
 const trades = [
   { label: "All Trade Estimating", href: "/trades/", note: "Single-trade takeoff and estimating" },
@@ -27,6 +30,7 @@ const tools = [
   { label: "All Tools", href: "/tools/", note: "Free planning tools, no sign-up" },
   { label: "Scope and Deliverables Planner", href: "/tools/scope-planner/", note: "Plan deliverables before you send drawings" },
   { label: "Estimating Fee Calculator", href: "/tools/estimating-fee-calculator/", note: "Scope band before you request a quote" },
+  { label: "Bid Deadline Planner", href: "/tools/bid-deadline-planner/", note: "Work backwards from your bid date" },
   { label: "Blog and Guides", href: "/blog/", note: "Estimating guides from the measuring desk" },
   { label: "Search", href: "/search/", note: "Find a service, trade or country page" },
 ];
@@ -36,6 +40,12 @@ const countries = [
   { label: "Ireland", href: "/ie/", note: "EUR, ARM measurement, tender work" },
   { label: "Canada", href: "/ca/", note: "CAD, ICI and multi-unit work" },
   { label: "Australia", href: "/au/", note: "AUD, metric, ASMM and ANZSMM" },
+  { label: "UAE", href: "/ae/", note: "AED, POMI and CESMM BOQ" },
+  { label: "Saudi Arabia", href: "/sa/", note: "SAR, POMI BOQ and tender support" },
+  { label: "Qatar", href: "/qa/", note: "QAR, QCS and CESMM BOQ" },
+  { label: "New Zealand", href: "/nz/", note: "NZD, ANZSMM measurement" },
+  { label: "Kuwait", href: "/kw/", note: "KWD, POMI quantity surveying support" },
+  { label: "Oman", href: "/om/", note: "OMR, POMI quantity surveying support" },
 ];
 
 function Logo() {

@@ -1,3 +1,8 @@
+import { p4aImages } from "./images-p4-a";
+import { p4bImages } from "./images-p4-b";
+import { p4cImages } from "./images-p4-c";
+import { p4dImages } from "./images-p4-d";
+import { p4eImages } from "./images-p4-e";
 export type PageImages = {
   hero: string;
   heroAlt: string;
@@ -6,7 +11,7 @@ export type PageImages = {
 
 const img = (name: string) => `/images/${name}`;
 
-export const pageImages: Record<string, PageImages> = {
+const basePageImages: Record<string, PageImages> = {
   "/services/construction-estimating/": {
     hero: img("svc-construction-hero.jpg"),
     heroAlt: "Construction estimating services - tower cranes over a building frame",
@@ -539,3 +544,5 @@ export const extraImages: Record<string, { src: string; alt: string; caption: st
     { src: img("subcontractors-extra2.jpg"), alt: "Estimating services for subcontractors - bid documents on a laptop", caption: "Exclusions listed so your bid stays protected." },
   ],
 };
+
+export const pageImages: Record<string, PageImages> = { ...basePageImages, ...p4aImages, ...p4bImages, ...p4cImages, ...p4dImages, ...p4eImages };

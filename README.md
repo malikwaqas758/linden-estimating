@@ -221,3 +221,19 @@ internal links and the sitemap in the same batch.
 ## Phase 2/3 images (31 Dec 2026)
 
 120 new photos (`p23-*-hero.jpg`, `p23-*-1.jpg`, `p23-*-2.jpg`, 3 per new page x 40 pages), free-license Pexels/Unsplash/Pixabay origin via image search, each under 100KB, dhash-deduped against all existing images. Full provenance per file: `design-preview/images-manifest-p23-a.json`, `-b.json`, `-c.json`, `-d.json` (source page URL, media URL, dimensions, KB, alt). Note: some files are re-hosted copies of free-license originals where direct CDN hosts were not returned by image search; manifest records the true source URL for audit or replacement. Site image total: 215.
+
+## Phase 4 completion (31 Dec 2026)
+
+All 61 Phase 4 pages from the 119-page clustering map are built: remaining
+trades, project types, audience pages, software-adjacent pages, Tier 1
+country children, Tier 2 hubs (UAE, Saudi Arabia, Qatar, New Zealand,
+Kuwait, Oman), guides, confidentiality/NDA trust page, bid deadline planner
+tool and consultant company page. Site total is 131 indexable pages
+(119 map pages + 12 extra home/blog/tools/policy pages), sitemap 131 URLs.
+
+Images: 183 new Phase 4 images (3 per page, p4-*.jpg), site total 398.
+Free-license sources (Pexels/Unsplash origin) with per-image provenance in
+design-preview/images-manifest-p4-a.json through images-manifest-p4-e.json.
+All new images under 100KB, dhash-deduped sitewide, alt text carries the
+page primary keyword. A few content images are portrait and a few heroes
+are under 1000px wide where source/compression required it; see manifests.

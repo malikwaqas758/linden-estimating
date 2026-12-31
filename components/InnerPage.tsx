@@ -4,6 +4,7 @@ import { pageImages, extraImages } from "@/lib/images";
 import QuoteForm from "./QuoteForm";
 import Faq from "./Faq";
 import JsonLd from "./JsonLd";
+import AuthorBox from "./AuthorBox";
 import { faqJsonLd, breadcrumbJsonLd } from "@/lib/seo";
 
 const NON_LANDING = new Set([
@@ -25,14 +26,26 @@ const TRADE_LINKS = [
   ["Masonry Estimating","/trades/masonry-estimating/"],["Steel and Metals","/trades/steel-metals-estimating/"],
   ["Painting Estimating","/trades/painting-estimating/"],["Insulation and Envelope","/trades/insulation-envelope-estimating/"],
   ["Waterproofing Estimating","/trades/waterproofing-estimating/"],["Fireproofing Estimating","/trades/fireproofing-estimating/"],
+  ["Mechanical Estimating","/trades/mechanical-estimating/"],["Millwork and Joinery","/trades/millwork-joinery-estimating/"],
+  ["Demolition Estimating","/trades/demolition-estimating/"],["Landscaping Estimating","/trades/landscaping-estimating/"],
+  ["Civil and Infrastructure","/trades/civil-infrastructure-estimating/"],["Glazing Estimating","/trades/glazing-estimating/"],
+  ["Ceilings Estimating","/trades/ceilings-estimating/"],["Doors, Windows and Hardware","/trades/doors-windows-hardware/"],
+  ["Fire Protection Estimating","/trades/fire-protection-estimating/"],["Groundworks Estimating","/trades/groundworks-estimating/"],
+  ["Fit-Out Estimating","/trades/fit-out-estimating/"],["Fence and Gutter Estimating","/trades/fence-gutter-estimating/"],
 ].map(([label, href]) => ({ label, href }));
 
 const COUNTRY_CHILDREN: Record<string, { label: string; href: string }[]> = {
-  "/us/": [{ label: "Quantity Takeoff Services USA", href: "/us/quantity-takeoff/" }, { label: "Public Bid Estimating", href: "/services/public-bid-estimating/" }],
-  "/uk/": [{ label: "Bill of Quantities Service UK", href: "/uk/bill-of-quantities/" }, { label: "Quantity Takeoff Service UK", href: "/uk/quantity-takeoff/" }, { label: "Extension and Renovation Estimating", href: "/projects/extension-renovation-estimating/" }],
-  "/ie/": [{ label: "Bill of Quantities Ireland", href: "/ie/bill-of-quantities/" }, { label: "Tender Pricing Ireland", href: "/ie/tender-pricing/" }],
-  "/ca/": [{ label: "Quantity Takeoff", href: "/services/quantity-takeoff/" }, { label: "Bid Leveling Services", href: "/services/bid-leveling-scope-gap/" }],
-  "/au/": [{ label: "Quantity Surveying Services Australia", href: "/au/quantity-surveying-boq/" }, { label: "Bill of Quantities", href: "/services/bill-of-quantities/" }],
+  "/us/": [{ label: "Quantity Takeoff Services USA", href: "/us/quantity-takeoff/" }, { label: "Subcontractor Estimating USA", href: "/us/subcontractor-estimating/" }, { label: "General Contractor Estimating USA", href: "/us/general-contractor-estimating/" }, { label: "Public Works Estimating USA", href: "/us/public-bid-estimating/" }, { label: "Public Bid Estimating", href: "/services/public-bid-estimating/" }],
+  "/uk/": [{ label: "Bill of Quantities Service UK", href: "/uk/bill-of-quantities/" }, { label: "Quantity Takeoff Service UK", href: "/uk/quantity-takeoff/" }, { label: "Tender Pricing UK", href: "/uk/tender-pricing/" }, { label: "Extension Estimating UK", href: "/uk/extension-estimating/" }, { label: "Quantity Surveying Support UK", href: "/uk/quantity-surveying-support/" }, { label: "Extension and Renovation Estimating", href: "/projects/extension-renovation-estimating/" }],
+  "/ie/": [{ label: "Bill of Quantities Ireland", href: "/ie/bill-of-quantities/" }, { label: "Tender Pricing Ireland", href: "/ie/tender-pricing/" }, { label: "Quantity Surveying Support Ireland", href: "/ie/quantity-surveying-support/" }, { label: "Extension and Renovation Estimating Ireland", href: "/ie/extension-renovation-estimating/" }],
+  "/ca/": [{ label: "Quantity Takeoff Canada CAD", href: "/ca/pricing/" }, { label: "Subcontractor Takeoff Canada", href: "/ca/subcontractor-takeoff/" }, { label: "Bid Leveling Canada", href: "/ca/bid-leveling/" }, { label: "Quantity Takeoff", href: "/services/quantity-takeoff/" }],
+  "/au/": [{ label: "Quantity Surveying Services Australia", href: "/au/quantity-surveying-boq/" }, { label: "Construction Takeoff Services Australia", href: "/au/quantity-takeoff/" }, { label: "Residential Estimating Australia", href: "/au/residential-estimating/" }, { label: "Commercial Estimating Australia", href: "/au/commercial-estimating/" }],
+  "/ae/": [{ label: "Bill of Quantities", href: "/services/bill-of-quantities/" }, { label: "Tender Pricing", href: "/services/tender-pricing/" }, { label: "Saudi Arabia BOQ", href: "/sa/" }, { label: "Qatar BOQ", href: "/qa/" }],
+  "/sa/": [{ label: "Bill of Quantities", href: "/services/bill-of-quantities/" }, { label: "Tender Pricing", href: "/services/tender-pricing/" }, { label: "UAE BOQ", href: "/ae/" }, { label: "Qatar BOQ", href: "/qa/" }],
+  "/qa/": [{ label: "Bill of Quantities", href: "/services/bill-of-quantities/" }, { label: "Civil and Infrastructure Estimating", href: "/trades/civil-infrastructure-estimating/" }, { label: "UAE BOQ", href: "/ae/" }, { label: "Saudi Arabia BOQ", href: "/sa/" }],
+  "/nz/": [{ label: "Bill of Quantities", href: "/services/bill-of-quantities/" }, { label: "Australia Estimating", href: "/au/" }, { label: "Quantity Takeoff", href: "/services/quantity-takeoff/" }],
+  "/kw/": [{ label: "Bill of Quantities", href: "/services/bill-of-quantities/" }, { label: "UAE BOQ", href: "/ae/" }, { label: "Oman Quantity Surveying", href: "/om/" }],
+  "/om/": [{ label: "Bill of Quantities", href: "/services/bill-of-quantities/" }, { label: "UAE BOQ", href: "/ae/" }, { label: "Kuwait Quantity Surveying", href: "/kw/" }],
 };
 
 const PROCESS = [
@@ -262,7 +275,7 @@ export default function InnerPage({
         </section>
       )}
 
-      {(page.slug === "/trades/" || ["/us/","/uk/","/ie/","/ca/","/au/"].includes(page.slug)) && (
+      {(page.slug === "/trades/" || ["/us/","/uk/","/ie/","/ca/","/au/","/ae/","/sa/","/qa/","/nz/","/kw/","/om/"].includes(page.slug)) && (
         <section className="section landing-related">
           <div className="container">
             <div className="section-head rule-head">
@@ -277,6 +290,8 @@ export default function InnerPage({
           </div>
         </section>
       )}
+
+      {page.slug.startsWith("/guides/") && (<section className="section"><div className="container"><AuthorBox /></div></section>)}
 
       {landing && page.related.length > 0 && (
         <section className="section landing-related">

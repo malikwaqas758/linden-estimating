@@ -30,6 +30,7 @@ export default function Footer() {
               <li><Link href="/services/bid-estimating-support/">Bid Estimating Support</Link></li>
               <li><Link href="/services/outsourced-estimating/">Outsourced Estimating</Link></li>
               <li><Link href="/services/tender-pricing/">Tender Pricing</Link></li>
+              <li><Link href="/services/consultant-company/">Estimating Consultants</Link></li>
               <li><Link href="/pricing/">Pricing</Link></li>
               <li><Link href="/samples/">Samples</Link></li>
             </ul>
@@ -58,6 +59,12 @@ export default function Footer() {
               <li><Link href="/ie/">Ireland</Link></li>
               <li><Link href="/ca/">Canada</Link></li>
               <li><Link href="/au/">Australia</Link></li>
+              <li><Link href="/ae/">UAE</Link></li>
+              <li><Link href="/sa/">Saudi Arabia</Link></li>
+              <li><Link href="/qa/">Qatar</Link></li>
+              <li><Link href="/nz/">New Zealand</Link></li>
+              <li><Link href="/kw/">Kuwait</Link></li>
+              <li><Link href="/om/">Oman</Link></li>
             </ul>
           </div>
           <div className="footer-col">
@@ -68,6 +75,8 @@ export default function Footer() {
               <li><Link href="/tools/">Tools</Link></li>
               <li><Link href="/tools/scope-planner/">Scope Planner</Link></li>
               <li><Link href="/tools/estimating-fee-calculator/">Fee Calculator</Link></li>
+              <li><Link href="/tools/bid-deadline-planner/">Bid Deadline Planner</Link></li>
+              <li><Link href="/trust/confidentiality-nda/">Confidentiality and NDA</Link></li>
               <li><Link href="/search/">Search</Link></li>
               <li><Link href="/about/">About</Link></li>
               <li><Link href="/contact/">Contact</Link></li>
