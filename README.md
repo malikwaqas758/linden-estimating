@@ -155,6 +155,45 @@ handler in `components/QuoteForm.tsx`.
 - `trades-hub-content.jpg` - https://byggmester-tb.no/
 - `trades-hub-hero.jpg` - https://csu-koenig-nbg.de/portfolio/bauturbo-und-flaechenmobilisierung/
 
+### Extra landing-page images (31 Dec 2026)
+
+30 additional real photos for landing-page content sections (2 per page across
+15 pages), Pexels free license only, sourced via image search with a
+pexels.com source page for every file, downloaded locally and optimised
+(JPEG, max 1200w, each under 100KB). Hash-checked against the 65 existing
+images and each other: no duplicates. Site total is now 95 images.
+
+- `svc-construction-extra1.jpg` - https://www.pexels.com/photo/tower-crane-during-daytime-93400/ (Pexels free license, added 31 Dec 2026)
+- `svc-construction-extra2.jpg` - https://www.pexels.com/photo/volunteer-search-party-10349587/ (Pexels free license, added 31 Dec 2026)
+- `svc-takeoff-extra1.jpg` - https://www.pexels.com/ja-jp/photo/6283225/ (Pexels free license, added 31 Dec 2026)
+- `svc-takeoff-extra2.jpg` - https://www.pexels.com/photo/a-photo-of-a-floor-plan-4458205/ (Pexels free license, added 31 Dec 2026)
+- `svc-cost-extra1.jpg` - https://pexels.com/photo/8296981 (Pexels free license, added 31 Dec 2026)
+- `svc-cost-extra2.jpg` - https://www.pexels.com/photo/architects-looking-at-blueprint-6285152/ (Pexels free license, added 31 Dec 2026)
+- `svc-boq-extra1.jpg` - https://www.pexels.com/photo/a-person-signing-the-contract-7875835/ (Pexels free license, added 31 Dec 2026)
+- `svc-boq-extra2.jpg` - https://www.pexels.com/uk-ua/photo/7937680/ (Pexels free license, added 31 Dec 2026)
+- `pricing-extra1.jpg` - https://www.pexels.com/photo/a-person-working-on-the-documents-using-a-calculator-8297220/ (Pexels free license, added 31 Dec 2026)
+- `pricing-extra2.jpg` - https://www.pexels.com/zh-cn/photo/7731337/ (Pexels free license, added 31 Dec 2026)
+- `samples-extra1.jpg` - https://www.pexels.com/zh-tw/photo/6325956/ (Pexels free license, added 31 Dec 2026)
+- `samples-extra2.jpg` - https://www.pexels.com/th-th/photo/8297537/ (Pexels free license, added 31 Dec 2026)
+- `country-us-extra1.jpg` - https://www.pexels.com/photo/gray-tower-crane-2566084/ (Pexels free license, added 31 Dec 2026)
+- `country-us-extra2.jpg` - https://www.pexels.com/photo/construction-workers-erecting-a-steel-frame-2383649/ (Pexels free license, added 31 Dec 2026)
+- `country-uk-extra1.jpg` - https://www.pexels.com/photo/construction-worker-on-scaffold-at-building-site-33011845/ (Pexels free license, added 31 Dec 2026)
+- `country-uk-extra2.jpg` - https://www.pexels.com/ko-kr/photo/38524284/ (Pexels free license, added 31 Dec 2026)
+- `country-ie-extra1.jpg` - https://www.pexels.com/photo/man-in-yellow-safety-vest-climbing-on-ladder-159358/ (Pexels free license, added 31 Dec 2026)
+- `country-ie-extra2.jpg` - https://www.pexels.com/photo/two-men-having-a-meeting-in-the-office-8278906/ (Pexels free license, added 31 Dec 2026)
+- `country-ca-extra1.jpg` - https://www.pexels.com/photo/construction-worker-handing-tool-to-co-worker-17410515/ (Pexels free license, added 31 Dec 2026)
+- `country-ca-extra2.jpg` - https://www.pexels.com/th-th/photo/11471983/ (Pexels free license, added 31 Dec 2026)
+- `country-au-extra1.jpg` - https://www.pexels.com/zh-cn/photo/210695/ (Pexels free license, added 31 Dec 2026)
+- `country-au-extra2.jpg` - https://www.pexels.com/fr-fr/photo/des-ouvriers-du-batiment-construisent-la-charpente-en-bois-du-toit-41285853/ (Pexels free license, added 31 Dec 2026)
+- `trades-hub-extra1.jpg` - https://www.pexels.com/th-th/photo/8961031/ (Pexels free license, added 31 Dec 2026)
+- `trades-hub-extra2.jpg` - https://www.pexels.com/photo/a-man-working-at-a-construction-site-8830265/ (Pexels free license, added 31 Dec 2026)
+- `trade-electrical-extra1.jpg` - https://www.pexels.com/photo/man-fixing-in-electric-box-26100225/ (Pexels free license, added 31 Dec 2026)
+- `trade-electrical-extra2.jpg` - https://www.pexels.com/ja-jp/photo/4981776/ (Pexels free license, added 31 Dec 2026)
+- `trade-drywall-extra1.jpg` - https://www.pexels.com/th-th/photo/4981812/ (Pexels free license, added 31 Dec 2026)
+- `trade-drywall-extra2.jpg` - https://www.pexels.com/photo/interior-of-house-during-construction-4642438/ (Pexels free license, added 31 Dec 2026)
+- `subcontractors-extra1.jpg` - https://www.pexels.com/photo/construction-workers-in-a-construction-site-8961522/ (Pexels free license, added 31 Dec 2026)
+- `subcontractors-extra2.jpg` - https://www.pexels.com/photo/a-person-holding-documents-7545311/ (Pexels free license, added 31 Dec 2026)
+
 ## Tracking setup (IDs pending from John)
 
 No analytics or verification IDs are hardcoded. Set these as GitHub Actions

@@ -158,7 +158,7 @@ export default function HomePage() {
               before we start.
             </p>
             <div className="hero-ctas">
-              <Link href="/get-a-quote/" className="btn btn-primary">Get a Fixed Quote</Link>
+              <a href="#quote" className="btn btn-primary">Get a Fixed Quote</a>
               <Link href="/samples/" className="btn btn-outline">See Sample Formats</Link>
             </div>
           </div>
@@ -170,7 +170,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <div className="container quote-wrap">
+      <div className="container quote-wrap" id="quote">
         <QuoteForm />
       </div>
 
@@ -431,7 +431,7 @@ export default function HomePage() {
         <img className="bg" src="/images/home-cta.jpg" alt="" width={1920} height={900} loading="lazy" aria-hidden="true" />
         <div className="shade" aria-hidden="true" />
         <div className="container">
-          <div className="cta-inner">
+          <div className="cta-inner cta-left">
             <h2>Have a bid coming up?</h2>
             <p>
               Send the drawings today and we will come back with a fixed fee and a
@@ -439,7 +439,7 @@ export default function HomePage() {
               work for you.
             </p>
             <div className="hero-ctas">
-              <Link href="/get-a-quote/" className="btn btn-primary">Request a Fixed Quote</Link>
+              <a href="#quote" className="btn btn-primary">Request a Fixed Quote</a>
               <Link href="/about/" className="btn btn-outline">Who We Are</Link>
             </div>
           </div>

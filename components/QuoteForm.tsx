@@ -61,17 +61,17 @@ export default function QuoteForm({ heading, intro }: { heading?: string; intro?
           <label htmlFor="qf-email">Email <span className="req">*</span></label>
           <input id="qf-email" name="email" type="email" required autoComplete="email" placeholder="you@company.com" value={email} onChange={(e) => setEmail(e.target.value)} />
         </div>
-        <div className="field full">
+        <div className="field">
           <label htmlFor="qf-phone">Phone</label>
           <input id="qf-phone" name="phone" type="tel" autoComplete="tel" placeholder="Optional, with country code" value={phone} onChange={(e) => setPhone(e.target.value)} />
+        </div>
+        <div className="field">
+          <label htmlFor="qf-file">Project Drawing Upload</label>
+          <input id="qf-file" name="drawing" type="file" accept=".pdf,.dwg,.dxf,.zip,.png,.jpg,.jpeg" onChange={(e) => setFileName(e.target.files?.[0]?.name || "")} />
         </div>
         <div className="field full">
           <label htmlFor="qf-details">Project Details / Message</label>
           <textarea id="qf-details" name="details" placeholder="Project type, location country, trades needed, bid date, and anything the drawings do not show." value={details} onChange={(e) => setDetails(e.target.value)} />
-        </div>
-        <div className="field full">
-          <label htmlFor="qf-file">Project Drawing Upload</label>
-          <input id="qf-file" name="drawing" type="file" accept=".pdf,.dwg,.dxf,.zip,.png,.jpg,.jpeg" onChange={(e) => setFileName(e.target.files?.[0]?.name || "")} />
         </div>
         <button type="submit" className="btn btn-primary">Request My Fixed Quote</button>
         <p className="form-note">

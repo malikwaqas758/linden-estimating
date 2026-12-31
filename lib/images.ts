@@ -155,3 +155,67 @@ export const pageImages: Record<string, PageImages> = {
     ],
   },
 };
+
+/** Extra in-content images for bulky landing pages (v4). Topic-matched, unique per page. */
+export const extraImages: Record<string, { src: string; alt: string; caption: string }[]> = {
+  "/services/construction-estimating/": [
+    { src: img("svc-construction-extra1.jpg"), alt: "Construction estimating services - commercial frame rising on site", caption: "Whole-job and package estimates measured trade by trade." },
+    { src: img("svc-construction-extra2.jpg"), alt: "Construction estimating services - estimator reviewing drawings in the office", caption: "Drawings checked against scope before numbers are built." },
+  ],
+  "/services/quantity-takeoff/": [
+    { src: img("svc-takeoff-extra1.jpg"), alt: "Quantity takeoff services - measuring a plan with a scale ruler", caption: "Measured quantities, not allowances dressed up as counts." },
+    { src: img("svc-takeoff-extra2.jpg"), alt: "Quantity takeoff services - marked floor plan close up", caption: "Colour-marked sheets show exactly what was counted." },
+  ],
+  "/services/cost-estimating/": [
+    { src: img("svc-cost-extra1.jpg"), alt: "Construction cost estimating services - calculator over cost documents", caption: "Labour, material and plant separated so rates can move." },
+    { src: img("svc-cost-extra2.jpg"), alt: "Construction cost estimating services - budget review meeting", caption: "Build-ups your team can adjust before the bid goes in." },
+  ],
+  "/services/bill-of-quantities/": [
+    { src: img("svc-boq-extra1.jpg"), alt: "Bill of quantities services - tender documents on a desk", caption: "Bills structured for direct tender pricing." },
+    { src: img("svc-boq-extra2.jpg"), alt: "Bill of quantities services - quantity surveyor checking plans", caption: "Descriptions written to prevent pricing disputes." },
+  ],
+  "/pricing/": [
+    { src: img("pricing-extra1.jpg"), alt: "Construction estimating cost - calculator beside drawings", caption: "Fee drivers are scope, sheets, trades and deadline." },
+    { src: img("pricing-extra2.jpg"), alt: "Construction estimating cost - discussing a fixed quote", caption: "One fixed fee, confirmed after we see the drawings." },
+  ],
+  "/samples/": [
+    { src: img("samples-extra1.jpg"), alt: "Sample takeoff - marked plans beside the quantity sheet", caption: "Sheet and marked plans always arrive together." },
+    { src: img("samples-extra2.jpg"), alt: "Sample takeoff - printed estimate over drawings", caption: "Assumptions and exclusions printed, not buried." },
+  ],
+  "/us/": [
+    { src: img("country-us-extra1.jpg"), alt: "Construction estimating services USA - commercial site work", caption: "CSI format, imperial units, USD pricing basis." },
+    { src: img("country-us-extra2.jpg"), alt: "Construction estimating services USA - steel crew at work", caption: "Trade packages measured for US bid forms." },
+  ],
+  "/uk/": [
+    { src: img("country-uk-extra1.jpg"), alt: "Estimating services UK - brickwork under construction", caption: "Metric measurement and NRM2 structure." },
+    { src: img("country-uk-extra2.jpg"), alt: "Estimating services UK - housing site team reviewing work", caption: "GBP tender support for builders and QS teams." },
+  ],
+  "/ie/": [
+    { src: img("country-ie-extra1.jpg"), alt: "Estimating services Ireland - new homes under construction", caption: "EUR estimates measured under ARM rules." },
+    { src: img("country-ie-extra2.jpg"), alt: "Estimating services Ireland - tender drawings review", caption: "Ready for eTenders and public work formats." },
+  ],
+  "/ca/": [
+    { src: img("country-ca-extra1.jpg"), alt: "Estimating service Canada - wood framing on site", caption: "ICI and multi-unit work in CAD." },
+    { src: img("country-ca-extra2.jpg"), alt: "Estimating service Canada - winter construction conditions", caption: "Metric or imperial, matched to your drawings." },
+  ],
+  "/au/": [
+    { src: img("country-au-extra1.jpg"), alt: "Estimating Australia - timber frame taking shape", caption: "ASMM and ANZSMM measurement, AUD basis." },
+    { src: img("country-au-extra2.jpg"), alt: "Estimating Australia - residential build in progress", caption: "Builder and subcontractor packages across Australia." },
+  ],
+  "/trades/": [
+    { src: img("trades-hub-extra1.jpg"), alt: "Trade estimating services - several trades on one site", caption: "Single-trade depth when deadlines stack up." },
+    { src: img("trades-hub-extra2.jpg"), alt: "Trade estimating services - framing crew at work", caption: "Overflow takeoff support, trade by trade." },
+  ],
+  "/trades/electrical-estimating/": [
+    { src: img("trade-electrical-extra1.jpg"), alt: "Electrical estimating services - wiring a distribution panel", caption: "Panels, switchgear and distribution counted." },
+    { src: img("trade-electrical-extra2.jpg"), alt: "Electrical estimating services - conduit runs being installed", caption: "Conduit, wire and devices from the drawings." },
+  ],
+  "/trades/drywall-estimating/": [
+    { src: img("trade-drywall-extra1.jpg"), alt: "Drywall estimating - board being installed on studs", caption: "Board measured by wall type and ceiling." },
+    { src: img("trade-drywall-extra2.jpg"), alt: "Drywall estimating - metal stud framing in progress", caption: "Studs, track and finishing levels separated." },
+  ],
+  "/for/subcontractors/": [
+    { src: img("subcontractors-extra1.jpg"), alt: "Estimating services for subcontractors - site team planning", caption: "Bid more work without another full-time hire." },
+    { src: img("subcontractors-extra2.jpg"), alt: "Estimating services for subcontractors - bid documents on a laptop", caption: "Exclusions listed so your bid stays protected." },
+  ],
+};
