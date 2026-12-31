@@ -502,11 +502,11 @@ export const servicePages: PageContent[] = [
     slug: "/samples/",
     title: "Sample Takeoff and Estimate Formats | Linden Estimating",
     description:
-      "What a sample takeoff pack contains: quantity sheets, priced lines, assumptions and marked-up drawings. Format examples shared on request, no invented projects.",
+      "What a sample takeoff pack contains: quantity sheets, priced lines, assumptions and marked-up drawings. Illustrative sample video and PDF sheets, no invented projects.",
     eyebrow: "Samples",
-    h1: "Sample takeoff and estimate formats, shared on request",
+    h1: "Sample takeoff and estimate formats",
     intro: [
-      "A sample takeoff shows you exactly how our quantities, pricing and assumptions are laid out before you trust us with a live bid. We share sample packs on request rather than posting client work publicly, because drawings and prices belong to the clients who paid for them, and that confidentiality protects you too.",
+      "A sample takeoff shows you exactly how our quantities, pricing and assumptions are laid out before you trust us with a live bid. Watch the illustrative sample walkthrough and download the sample sheets below. We never post client work publicly, because drawings and prices belong to the clients who paid for them, and that confidentiality protects you too.",
       "To be straightforward: the samples are format examples that demonstrate structure, units, descriptions and summary layout. They are not presented as real named projects, and we will not dress them up as case studies. What you are judging is the clarity of the document your team would receive.",
     ],
     sections: [
@@ -546,9 +546,9 @@ export const servicePages: PageContent[] = [
         ],
       },
       {
-        heading: "Requesting a sample, and what happens next",
+        heading: "Using the samples, and what happens next",
         paragraphs: [
-          "Ask through the quote page and tell us your trade and country, and we will send the sample format closest to your work, in metric or imperial units as appropriate. If the layout suits, the next step is simply sending drawings for a fixed quote. If you need a different structure for your estimating software, say so early and we will confirm whether we can match it.",
+          "Download the illustrative sample sheets on this page and judge the layout against your own bid process. If the layout suits, the next step is simply sending drawings for a fixed quote. If you need a different structure for your estimating software, say so early and we will confirm whether we can match it.",
         ],
         bullets: [
           "Tell us your trade and project country",
@@ -565,7 +565,7 @@ export const servicePages: PageContent[] = [
       },
       {
         q: "How do I get a sample pack?",
-        a: "Request one through the get a quote page, mentioning your trade and country. We will send the format example closest to your type of work so the units and terminology feel familiar.",
+        a: "The illustrative sample video and PDF sheets are downloadable on this page. For a format closer to your trade and country, ask through the get a quote page and mention your trade, country and preferred units.",
       },
       {
         q: "Can I see a sample for my specific trade?",
@@ -581,7 +581,7 @@ export const servicePages: PageContent[] = [
       },
       {
         q: "Is there a charge for a sample?",
-        a: "No. Samples are shared free on request so you can judge the format before committing. The first thing you would ever pay for is estimating work you have approved in a written quote.",
+        a: "No. The illustrative samples on this page are free to watch and download so you can judge the format before committing. The first thing you would ever pay for is estimating work you have approved in a written quote.",
       },
     ],
     related: [

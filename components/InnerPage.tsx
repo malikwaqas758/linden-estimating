@@ -73,10 +73,12 @@ export default function InnerPage({
   page,
   showQuoteForm = true,
   children,
+  afterArticle,
 }: {
   page: PageContent;
   showQuoteForm?: boolean;
   children?: React.ReactNode;
+  afterArticle?: React.ReactNode;
 }) {
   const images = pageImages[page.slug];
   const extras = extraImages[page.slug] || [];
@@ -226,6 +228,8 @@ export default function InnerPage({
 
         </div>
       </section>
+
+      {afterArticle}
 
       {landing && (
         <section className="section band-white landing-band" id="how-it-runs">
