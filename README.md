@@ -217,3 +217,7 @@ GitHub Pages static hosting cannot issue true 301 redirects. No URLs have
 moved so far. If a page ever moves, keep the old URL as a meta-refresh stub
 page pointing to the new URL with a canonical to the new page, and update
 internal links and the sitemap in the same batch.
+
+## Phase 2/3 images (31 Dec 2026)
+
+120 new photos (`p23-*-hero.jpg`, `p23-*-1.jpg`, `p23-*-2.jpg`, 3 per new page x 40 pages), free-license Pexels/Unsplash/Pixabay origin via image search, each under 100KB, dhash-deduped against all existing images. Full provenance per file: `design-preview/images-manifest-p23-a.json`, `-b.json`, `-c.json`, `-d.json` (source page URL, media URL, dimensions, KB, alt). Note: some files are re-hosted copies of free-license originals where direct CDN hosts were not returned by image search; manifest records the true source URL for audit or replacement. Site image total: 215.

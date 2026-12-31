@@ -48,3 +48,50 @@ How to read: Volume/KD/CPC are real Ahrefs rows captured 31 Dec 2026 (clustering
 ## Audit standard applied 31 Dec 2026
 
 Every page: primary keyword in SEO title, meta description, H1 (exact or close natural variant on country pages, e.g. "Estimating Services in the UK"), intro, at least one H2, and hero image alt (policy pages disclaimer/cookie have no hero image by design). Titles max 60 chars (articles under 59), metas max 160 (articles under 145). Density is reported, never stuffed. Internal links use descriptive anchors.
+
+## Phase 2 and Phase 3 commercial pages (added 31 Dec 2026, 40 pages, site total 70)
+
+| URL | Primary keyword | Ahrefs vol/KD/CPC | Secondary keywords | Target |
+|---|---|---|---|---|
+| /services/bid-estimating-support/ | bid estimating services | No Ahrefs row captured | estimating and bidding 80/KD1 [US] | Worldwide, Tier 1 priority |
+| /services/public-bid-estimating/ | public bid estimating services | No Ahrefs row captured | government construction estimating; public works estimating | Worldwide, Tier 1 priority |
+| /services/bid-leveling-scope-gap/ | bid leveling services | No Ahrefs row captured | subcontractor bid leveling; scope gap analysis | Worldwide, Tier 1 priority |
+| /services/material-takeoff/ | material takeoff services | No Ahrefs row captured | material takeoffs; material list takeoff | Worldwide, Tier 1 priority |
+| /services/preliminary-budget-estimates/ | preliminary estimating services | 200 / KD 0 [US] | budget estimating services 150/KD0; pre construction estimating 100/KD0 [US] | Worldwide, Tier 1 priority |
+| /services/tender-pricing/ | tender pricing services | No Ahrefs row captured | tender estimating support | UK/Ireland-led |
+| /services/outsourced-estimating/ | outsource estimating services | 150 / KD 1 / $6.00 [US] | outsourcing construction estimating 100/KD0; freelance estimating services 100/KD0 [US] | Worldwide, Tier 1 priority |
+| /trades/hvac-estimating/ | hvac estimating services | 250 / KD 0 / $10.00 [US] | hvac estimating 250/KD3; ductwork estimating 150/KD9 [US] | Worldwide, Tier 1 priority |
+| /trades/plumbing-estimating/ | plumbing estimating services | 30 / KD 2 / $7.00 [US] | plumbing estimating 150/KD8 [US] | Worldwide, Tier 1 priority |
+| /trades/concrete-estimating/ | concrete estimating services | 100 / KD 2 / $4.50 [US] | concrete estimating 100/KD2 [US], 100/KD4 [AU] | Worldwide, Tier 1 priority |
+| /trades/flooring-estimating/ | flooring estimating services | 200 / KD 0 / $4.50 [US] | flooring estimating 100/KD3 [US] | Worldwide, Tier 1 priority |
+| /trades/roofing-estimating/ | roofing estimating services | 100 / KD 5 / $6.00 [US] | roof estimating 150/KD19 [US] | Worldwide, Tier 1 priority |
+| /trades/framing-lumber-estimating/ | framing estimating services | 80 / KD 0 [US] | lumber takeoff (no row) | Worldwide, Tier 1 priority |
+| /trades/mep-estimating/ | mep estimating | 150 / KD 0 / $4.50 [US] | MEP estimating services (no row) | Worldwide, Tier 1 priority |
+| /trades/earthwork-sitework-estimating/ | sitework estimating services | 200 / KD 7 / $5.00 [US] | earthwork estimating 70/KD0 [US] | Worldwide, Tier 1 priority |
+| /for/builders/ | estimating services for builders | 50 / KD 11 / $8.00 [US] | builder estimating services (no row) | Worldwide, Tier 1 priority |
+| /for/general-contractors/ | estimating services for general contractors | No Ahrefs row captured | general contractor estimating 80/KD14 [US] | Worldwide, Tier 1 priority |
+| /projects/residential-estimating/ | residential construction estimating services | 70 / KD 0 / $3.50 [US] | residential construction estimating 150/KD0 [AU] | Worldwide, Tier 1 priority |
+| /projects/commercial-estimating/ | commercial estimating services | 100 / KD 9 [US] | commercial construction cost estimating 200/KD3 [US] | Worldwide, Tier 1 priority |
+| /projects/extension-renovation-estimating/ | estimating building costs uk | 60 / KD 17 / $1.10 [UK] | house extension estimating (no row) | UK/Ireland-led |
+| /uk/bill-of-quantities/ | bill of quantities service UK | No Ahrefs row captured | BOQ preparation UK | United Kingdom |
+| /ie/bill-of-quantities/ | bill of quantities Ireland | No Ahrefs row captured | BOQ ARM5 Ireland | Ireland |
+| /guides/how-to-choose-estimating-service/ | how to choose a construction estimating service | No Ahrefs row captured | best estimating company (no row) | Worldwide, Tier 1 priority |
+| /guides/estimating-accuracy-checking/ | how accurate are outsourced takeoffs | No Ahrefs row captured | estimating accuracy; quantity checking service | Worldwide, Tier 1 priority |
+| /services/dedicated-estimator/ | dedicated estimator services | No Ahrefs row captured | dedicated remote estimator | Worldwide, Tier 1 priority |
+| /services/monthly-estimating-plan/ | monthly estimating package | No Ahrefs row captured | monthly takeoff package | Worldwide, Tier 1 priority |
+| /trades/masonry-estimating/ | masonry estimating services | 150 / KD 5 / $5.00 [US] | brickwork takeoff (no row) | Worldwide, Tier 1 priority |
+| /trades/steel-metals-estimating/ | steel estimating | 150 / KD 0 / $1.90 [US] | structural steel estimating services 100/KD1 [US] | Worldwide, Tier 1 priority |
+| /trades/painting-estimating/ | painting estimating services | 200 / KD 0 / $8.00 [US] | painting takeoff (no row) | Worldwide, Tier 1 priority |
+| /trades/insulation-envelope-estimating/ | insulation estimating services | 150 / KD 0 [US] | insulation estimating 100/KD0 [US] | Worldwide, Tier 1 priority |
+| /trades/waterproofing-estimating/ | waterproofing estimating services | 150 / KD 0 [US] | waterproofing takeoff (no row) | Worldwide, Tier 1 priority |
+| /trades/fireproofing-estimating/ | fireproofing estimating services | 150 / KD 0 / $8.00 [US] | fireproofing takeoff (no row) | Worldwide, Tier 1 priority |
+| /projects/industrial-estimating/ | industrial estimating services | 150 / KD 0 / $6.00 [US] | warehouse estimating (no row) | Worldwide, Tier 1 priority |
+| /for/architects/ | estimating for architects | No Ahrefs row captured | architectural estimating 60/KD8 [US] | Worldwide, Tier 1 priority |
+| /for/suppliers-merchants/ | takeoff services for suppliers | No Ahrefs row captured | material lists for suppliers | Worldwide, Tier 1 priority |
+| /us/quantity-takeoff/ | quantity takeoff services USA | No Ahrefs row captured | takeoff services for US contractors | United States |
+| /uk/quantity-takeoff/ | quantity takeoff service UK | No Ahrefs row captured | measured takeoff UK | United Kingdom |
+| /ie/tender-pricing/ | tender pricing Ireland | No Ahrefs row captured | estimating tender support Ireland | Ireland |
+| /au/quantity-surveying-boq/ | quantity surveying services Australia | No Ahrefs row captured | BOQ Australia; quantity takeoff services 80/KD N/A [AU] | Australia |
+| /tools/estimating-fee-calculator/ | estimating fee calculator | No Ahrefs row captured | takeoff cost calculator (no row) | Worldwide, Tier 1 priority |
+
+Phase 4 gated backlog (Tier 2 countries, city/state, software, remaining country-child matrices) is NOT built and stays gated on enquiry evidence.

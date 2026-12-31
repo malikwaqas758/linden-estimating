@@ -66,6 +66,21 @@ export default function ToolsPage() {
                 <Link href="/tools/scope-planner/" className="text-link">Open the planner</Link>
               </div>
             </article>
+            <article className="blog-card">
+              <Link href="/tools/estimating-fee-calculator/" className="blog-card-img">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src="/images/p23-fee-calc-hero.jpg" alt="Estimating fee calculator - working out estimating scope" width={1100} height={688} loading="lazy" />
+              </Link>
+              <div className="blog-card-body">
+                <p className="blog-meta">Calculator - 1 minute</p>
+                <h2><Link href="/tools/estimating-fee-calculator/">Estimating Fee Calculator</Link></h2>
+                <p>
+                  Answer five scope questions and get a complexity band plus the
+                  factors that drive your fixed fee. Honest scope, never an invented price.
+                </p>
+                <Link href="/tools/estimating-fee-calculator/" className="text-link">Open the calculator</Link>
+              </div>
+            </article>
           </div>
           <article className="article" style={{ marginTop: 44 }}>
             <h2>Estimating tools built for scope, not guesswork</h2>

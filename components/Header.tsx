@@ -8,16 +8,25 @@ const services = [
   { label: "Quantity Takeoff", href: "/services/quantity-takeoff/", note: "Measured quantities with marked plans" },
   { label: "Cost Estimating", href: "/services/cost-estimating/", note: "Priced estimates built trade by trade" },
   { label: "Bill of Quantities", href: "/services/bill-of-quantities/", note: "BOQ preparation to your standard" },
+  { label: "Bid Estimating Support", href: "/services/bid-estimating-support/", note: "Help through the bid deadline" },
+  { label: "Material Takeoff", href: "/services/material-takeoff/", note: "Order-ready material lists" },
+  { label: "Preliminary Budget Estimates", href: "/services/preliminary-budget-estimates/", note: "Early-stage cost checks" },
+  { label: "Outsourced Estimating", href: "/services/outsourced-estimating/", note: "Overflow estimating capacity" },
 ];
 const trades = [
   { label: "All Trade Estimating", href: "/trades/", note: "Single-trade takeoff and estimating" },
   { label: "Electrical Estimating", href: "/trades/electrical-estimating/", note: "Devices, conduit, wire and gear" },
   { label: "Drywall Estimating", href: "/trades/drywall-estimating/", note: "Board, framing and finishing" },
+  { label: "HVAC Estimating", href: "/trades/hvac-estimating/", note: "Duct, equipment and piping" },
+  { label: "Plumbing Estimating", href: "/trades/plumbing-estimating/", note: "Pipe, fittings and fixtures" },
+  { label: "Concrete Estimating", href: "/trades/concrete-estimating/", note: "Yards, rebar and formwork" },
+  { label: "MEP Estimating", href: "/trades/mep-estimating/", note: "Mechanical, electrical, plumbing" },
   { label: "For Subcontractors", href: "/for/subcontractors/", note: "Overflow help when bids stack up" },
 ];
 const tools = [
   { label: "All Tools", href: "/tools/", note: "Free planning tools, no sign-up" },
   { label: "Scope and Deliverables Planner", href: "/tools/scope-planner/", note: "Plan deliverables before you send drawings" },
+  { label: "Estimating Fee Calculator", href: "/tools/estimating-fee-calculator/", note: "Scope band before you request a quote" },
   { label: "Blog and Guides", href: "/blog/", note: "Estimating guides from the measuring desk" },
   { label: "Search", href: "/search/", note: "Find a service, trade or country page" },
 ];

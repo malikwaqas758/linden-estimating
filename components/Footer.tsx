@@ -27,6 +27,9 @@ export default function Footer() {
               <li><Link href="/services/quantity-takeoff/">Quantity Takeoff</Link></li>
               <li><Link href="/services/cost-estimating/">Cost Estimating</Link></li>
               <li><Link href="/services/bill-of-quantities/">Bill of Quantities</Link></li>
+              <li><Link href="/services/bid-estimating-support/">Bid Estimating Support</Link></li>
+              <li><Link href="/services/outsourced-estimating/">Outsourced Estimating</Link></li>
+              <li><Link href="/services/tender-pricing/">Tender Pricing</Link></li>
               <li><Link href="/pricing/">Pricing</Link></li>
               <li><Link href="/samples/">Samples</Link></li>
             </ul>
@@ -37,7 +40,13 @@ export default function Footer() {
               <li><Link href="/trades/">All Trade Estimating</Link></li>
               <li><Link href="/trades/electrical-estimating/">Electrical Estimating</Link></li>
               <li><Link href="/trades/drywall-estimating/">Drywall Estimating</Link></li>
+              <li><Link href="/trades/hvac-estimating/">HVAC Estimating</Link></li>
+              <li><Link href="/trades/plumbing-estimating/">Plumbing Estimating</Link></li>
+              <li><Link href="/trades/concrete-estimating/">Concrete Estimating</Link></li>
+              <li><Link href="/trades/mep-estimating/">MEP Estimating</Link></li>
               <li><Link href="/for/subcontractors/">For Subcontractors</Link></li>
+              <li><Link href="/for/builders/">For Builders</Link></li>
+              <li><Link href="/for/general-contractors/">For General Contractors</Link></li>
               <li><Link href="/guides/takeoff-vs-estimate-vs-boq/">Takeoff vs Estimate vs BOQ</Link></li>
             </ul>
           </div>
@@ -58,6 +67,7 @@ export default function Footer() {
               <li><Link href="/blog/">Blog and Guides</Link></li>
               <li><Link href="/tools/">Tools</Link></li>
               <li><Link href="/tools/scope-planner/">Scope Planner</Link></li>
+              <li><Link href="/tools/estimating-fee-calculator/">Fee Calculator</Link></li>
               <li><Link href="/search/">Search</Link></li>
               <li><Link href="/about/">About</Link></li>
               <li><Link href="/contact/">Contact</Link></li>

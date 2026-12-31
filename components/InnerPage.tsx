@@ -6,25 +6,34 @@ import Faq from "./Faq";
 import JsonLd from "./JsonLd";
 import { faqJsonLd, breadcrumbJsonLd } from "@/lib/seo";
 
-const LANDING = new Set([
-  "/services/construction-estimating/",
-  "/services/quantity-takeoff/",
-  "/services/cost-estimating/",
-  "/services/bill-of-quantities/",
-  "/pricing/",
-  "/samples/",
-  "/get-a-quote/",
-  "/us/",
-  "/uk/",
-  "/ie/",
-  "/ca/",
-  "/au/",
-  "/trades/",
-  "/trades/electrical-estimating/",
-  "/trades/drywall-estimating/",
-  "/for/subcontractors/",
-  "/guides/takeoff-vs-estimate-vs-boq/",
+const NON_LANDING = new Set([
+  "/about/",
+  "/contact/",
+  "/privacy-policy/",
+  "/terms/",
+  "/disclaimer/",
+  "/cookie-policy/",
 ]);
+
+
+const TRADE_LINKS = [
+  ["Electrical Estimating","/trades/electrical-estimating/"],["Drywall Estimating","/trades/drywall-estimating/"],
+  ["HVAC Estimating","/trades/hvac-estimating/"],["Plumbing Estimating","/trades/plumbing-estimating/"],
+  ["Concrete Estimating","/trades/concrete-estimating/"],["Flooring Estimating","/trades/flooring-estimating/"],
+  ["Roofing Estimating","/trades/roofing-estimating/"],["Framing and Lumber","/trades/framing-lumber-estimating/"],
+  ["MEP Estimating","/trades/mep-estimating/"],["Earthwork and Sitework","/trades/earthwork-sitework-estimating/"],
+  ["Masonry Estimating","/trades/masonry-estimating/"],["Steel and Metals","/trades/steel-metals-estimating/"],
+  ["Painting Estimating","/trades/painting-estimating/"],["Insulation and Envelope","/trades/insulation-envelope-estimating/"],
+  ["Waterproofing Estimating","/trades/waterproofing-estimating/"],["Fireproofing Estimating","/trades/fireproofing-estimating/"],
+].map(([label, href]) => ({ label, href }));
+
+const COUNTRY_CHILDREN: Record<string, { label: string; href: string }[]> = {
+  "/us/": [{ label: "Quantity Takeoff Services USA", href: "/us/quantity-takeoff/" }, { label: "Public Bid Estimating", href: "/services/public-bid-estimating/" }],
+  "/uk/": [{ label: "Bill of Quantities Service UK", href: "/uk/bill-of-quantities/" }, { label: "Quantity Takeoff Service UK", href: "/uk/quantity-takeoff/" }, { label: "Extension and Renovation Estimating", href: "/projects/extension-renovation-estimating/" }],
+  "/ie/": [{ label: "Bill of Quantities Ireland", href: "/ie/bill-of-quantities/" }, { label: "Tender Pricing Ireland", href: "/ie/tender-pricing/" }],
+  "/ca/": [{ label: "Quantity Takeoff", href: "/services/quantity-takeoff/" }, { label: "Bid Leveling Services", href: "/services/bid-leveling-scope-gap/" }],
+  "/au/": [{ label: "Quantity Surveying Services Australia", href: "/au/quantity-surveying-boq/" }, { label: "Bill of Quantities", href: "/services/bill-of-quantities/" }],
+};
 
 const PROCESS = [
   { n: "01", t: "Send the drawings", d: "Email the drawing set or a download link, with your bid date and the scope you need priced or measured." },
@@ -49,13 +58,15 @@ function anchorId(heading: string) {
 export default function InnerPage({
   page,
   showQuoteForm = true,
+  children,
 }: {
   page: PageContent;
   showQuoteForm?: boolean;
+  children?: React.ReactNode;
 }) {
   const images = pageImages[page.slug];
   const extras = extraImages[page.slug] || [];
-  const landing = LANDING.has(page.slug);
+  const landing = !NON_LANDING.has(page.slug);
   const splitImages = [...(images?.content || []), ...extras];
   const ctaImage = extras[1] || extras[0] || images?.content[0];
 
@@ -95,6 +106,8 @@ export default function InnerPage({
           </div>
         </div>
       </section>
+
+      {children}
 
       {showQuoteForm && (
         <section className="quote-section" id="quote" aria-label="Request a fixed quote">
@@ -244,6 +257,22 @@ export default function InnerPage({
                 <p className="sample-note">Spreadsheet, marked plans, assumptions and exclusions arrive together.</p>
                 <Link className="text-link" href="/samples/">See the sample format</Link>
               </div>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {(page.slug === "/trades/" || ["/us/","/uk/","/ie/","/ca/","/au/"].includes(page.slug)) && (
+        <section className="section landing-related">
+          <div className="container">
+            <div className="section-head rule-head">
+              <p className="kicker">Browse</p>
+              <h2>{page.slug === "/trades/" ? "All trade estimating pages" : "Services for this country"}</h2>
+            </div>
+            <div className="hub-link-grid">
+              {(page.slug === "/trades/" ? TRADE_LINKS : COUNTRY_CHILDREN[page.slug] || []).map((l) => (
+                <Link key={l.href} href={l.href} className="hub-link">{l.label}</Link>
+              ))}
             </div>
           </div>
         </section>
