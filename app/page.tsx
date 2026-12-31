@@ -4,6 +4,7 @@ import QuoteForm from "@/components/QuoteForm";
 import Faq from "@/components/Faq";
 import JsonLd from "@/components/JsonLd";
 import { orgJsonLd, websiteJsonLd, faqJsonLd } from "@/lib/seo";
+import { blogPosts } from "@/lib/blog";
 import type { PageContent } from "@/lib/types";
 
 const homeFaqs = [
@@ -383,6 +384,43 @@ export default function HomePage() {
             <img src="/images/home-pricing.jpg" alt="Working through estimate costs with drawings and a calculator" width={1100} height={825} loading="lazy" />
             <figcaption>New to outsourcing estimating? Start with one trade and judge the work.</figcaption>
           </figure>
+        </div>
+      </section>
+
+      <section className="section band-white">
+        <div className="container">
+          <div className="section-head rule-head">
+            <h2>Plan the job before you send drawings</h2>
+            <p>Free tools and guides from the measuring desk - no sign-up.</p>
+          </div>
+          <div className="blog-grid">
+            <article className="blog-card">
+              <Link href="/tools/scope-planner/" className="blog-card-img">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src="/images/tool-planner.jpg" alt="Checklist clipboard beside construction plans" width={1100} height={688} loading="lazy" />
+              </Link>
+              <div className="blog-card-body">
+                <p className="blog-meta">Free tool - 2 minutes</p>
+                <h3><Link href="/tools/scope-planner/">Scope and Deliverables Planner</Link></h3>
+                <p>Recommended deliverables, documents to send and a complexity band for your project, plus a ready-to-paste enquiry summary.</p>
+                <Link href="/tools/scope-planner/" className="text-link">Open the planner</Link>
+              </div>
+            </article>
+            {blogPosts.slice(0, 2).map((post) => (
+              <article key={post.slug} className="blog-card">
+                <Link href={post.slug} className="blog-card-img">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={post.image} alt={post.imageAlt} width={1100} height={688} loading="lazy" />
+                </Link>
+                <div className="blog-card-body">
+                  <p className="blog-meta">{post.category} - {post.readingTime}</p>
+                  <h3><Link href={post.slug}>{post.h1}</Link></h3>
+                  <p>{post.description}</p>
+                  <Link href={post.slug} className="text-link">Read the guide</Link>
+                </div>
+              </article>
+            ))}
+          </div>
         </div>
       </section>
 

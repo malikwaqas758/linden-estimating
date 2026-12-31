@@ -490,6 +490,7 @@ export const servicePages: PageContent[] = [
       { label: "Get a fixed price quote", href: "/get-a-quote/", note: "What to send so we can quote accurately first time." },
       { label: "Construction estimating services", href: "/services/construction-estimating/", note: "What the full service includes, trade by trade." },
       { label: "Sample formats", href: "/samples/", note: "See the deliverables a quote would cover." },
+      { label: "Scope and Deliverables Planner", href: "/tools/scope-planner/", note: "Free tool - plan deliverables before requesting a quote." },
       { label: "For subcontractors", href: "/for/subcontractors/", note: "How trade contractors use outsourced estimating." },
     ],
     breadcrumb: [

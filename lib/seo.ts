@@ -64,4 +64,9 @@ export const websiteJsonLd = {
   "@type": "WebSite",
   name: "Linden Estimating",
   url: SITE + "/",
+  potentialAction: {
+    "@type": "SearchAction",
+    target: { "@type": "EntryPoint", urlTemplate: SITE + "/search/?q={search_term_string}" },
+    "query-input": "required name=search_term_string",
+  },
 };

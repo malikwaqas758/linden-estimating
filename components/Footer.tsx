@@ -21,7 +21,7 @@ export default function Footer() {
             <Link href="/get-a-quote/" className="btn btn-primary">Get a Quote</Link>
           </div>
           <div className="footer-col">
-            <h4>Services</h4>
+            <h4>Categories - Services</h4>
             <ul>
               <li><Link href="/services/construction-estimating/">Construction Estimating</Link></li>
               <li><Link href="/services/quantity-takeoff/">Quantity Takeoff</Link></li>
@@ -32,7 +32,7 @@ export default function Footer() {
             </ul>
           </div>
           <div className="footer-col">
-            <h4>Trades</h4>
+            <h4>Categories - Trades</h4>
             <ul>
               <li><Link href="/trades/">All Trade Estimating</Link></li>
               <li><Link href="/trades/electrical-estimating/">Electrical Estimating</Link></li>
@@ -42,13 +42,26 @@ export default function Footer() {
             </ul>
           </div>
           <div className="footer-col">
-            <h4>Countries</h4>
+            <h4>Categories - Countries</h4>
             <ul>
               <li><Link href="/us/">United States</Link></li>
               <li><Link href="/uk/">United Kingdom</Link></li>
               <li><Link href="/ie/">Ireland</Link></li>
               <li><Link href="/ca/">Canada</Link></li>
               <li><Link href="/au/">Australia</Link></li>
+            </ul>
+          </div>
+          <div className="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><Link href="/">Home</Link></li>
+              <li><Link href="/blog/">Blog and Guides</Link></li>
+              <li><Link href="/tools/">Tools</Link></li>
+              <li><Link href="/tools/scope-planner/">Scope Planner</Link></li>
+              <li><Link href="/search/">Search</Link></li>
+              <li><Link href="/about/">About</Link></li>
+              <li><Link href="/contact/">Contact</Link></li>
+              <li><Link href="/get-a-quote/">Get a Quote</Link></li>
             </ul>
           </div>
           <div className="footer-col">
@@ -76,6 +89,8 @@ export default function Footer() {
               <Link href="/about/">About</Link>
               <Link href="/contact/">Contact</Link>
               <Link href="/privacy-policy/">Privacy Policy</Link>
+              <Link href="/cookie-policy/">Cookie Policy</Link>
+              <Link href="/disclaimer/">Disclaimer</Link>
               <Link href="/terms/">Terms</Link>
             </span>
           </div>

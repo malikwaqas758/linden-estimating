@@ -553,6 +553,13 @@ export const restPages: PageContent[] = [
         ],
       },
       {
+        heading: "Who writes our guides",
+        paragraphs: [
+          "Articles and guides on this site are written by the Linden Estimating team under one consistent byline - Linden Estimating. We write from the documents we measure: drawings, specifications, scope letters and tender packs across the US, UK, Ireland, Canada and Australia.",
+          "We do not publish invented credentials, qualifications or client names. Where a guide describes measurement practice, it describes the convention of the market named - CSI format in the US, NRM2 in the UK, ARM in Ireland, ASMM and ANZSMM in Australia - so you can check it against the standard itself.",
+        ],
+      },
+      {
         heading: "Who we help",
         paragraphs: [
           "Our clients are subcontractors bidding more work than they can measure, builders pricing packages inside larger jobs, and owners who need a budget or tender document they can rely on. Electrical and drywall trades have dedicated pages, other trades are quoted on request, and full-project takeoff, cost estimating and bills of quantities sit alongside them.",
@@ -710,6 +717,21 @@ export const restPages: PageContent[] = [
         paragraphs: [
           "We keep enquiry emails and project records for as long as needed to carry out the work, answer follow-up questions and meet ordinary business record-keeping. Records that are no longer needed are deleted in the normal course of housekeeping.",
           "You may ask what information we hold about you, ask for it to be corrected, or ask for it to be deleted, by emailing info@lindenestimating.com. We will respond within a reasonable time and explain if any record must be kept for legal or accounting reasons.",
+        ],
+      },
+      {
+        heading: "Your rights under GDPR (UK, Ireland and EU)",
+        paragraphs: [
+          "If you are in the United Kingdom, Ireland or the European Union, data protection law gives you rights over your personal data. We process enquiry and project information to respond to you and to perform work you approve - the lawful bases are taking steps at your request before a contract, performing that contract, and our legitimate interest in running the service securely.",
+          "You may request access to the personal data we hold about you, correction of inaccurate data, deletion, restriction of processing, and a portable copy of data you provided. You may also object to processing based on legitimate interests. Email info@lindenestimating.com and we will respond within the time the law allows, normally one month. If you believe we have handled your data unlawfully, you may complain to your national data protection authority - the ICO in the UK or the Data Protection Commission in Ireland.",
+          "We are a remote service and transfer project documents electronically. We keep transfers to the minimum needed to do the work, use reputable email and storage providers, and never sell personal data. We have not appointed a data protection officer, as our processing is small in scale; privacy questions go to info@lindenestimating.com.",
+        ],
+      },
+      {
+        heading: "Your rights under CCPA (California)",
+        paragraphs: [
+          "If you are a California resident, the California Consumer Privacy Act gives you the right to know what personal information we collect and why, to request deletion, to correct inaccurate information, and to not be discriminated against for exercising these rights. The categories we collect are identifiers you send us - name, email address and project documents - used only to answer enquiries and carry out approved work.",
+          "We do not sell or share personal information for cross-context behavioural advertising, and we do not use sensitive personal information beyond what is needed to provide the service. To make a request, email info@lindenestimating.com; we will verify the request against the email address you contacted us from and respond within the time the law allows.",
         ],
       },
       {

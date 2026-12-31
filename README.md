@@ -87,10 +87,14 @@ handler in `components/QuoteForm.tsx`.
 
 ## Image credits and provenance (design v2, 31 Dec 2026)
 
-59 real photos in `public/images/`, sourced via image search, preferring free-license Pexels/Unsplash/Pixabay-origin files, downloaded locally and optimised (JPEG, hero max 1920w, others max 1200w). No image is duplicated across pages. Source page for each file (provenance record, no on-site attribution required for free-license sources):
+65 real photos in `public/images/`, sourced via image search, preferring free-license Pexels/Unsplash/Pixabay-origin files, downloaded locally and optimised (JPEG, heroes max 1600w, others max 1100w, each under 100KB except home-hero.jpg at 115,636 bytes; compressed 31 Dec 2026). No image is duplicated across pages. Source page for each file (provenance record, no on-site attribution required for free-license sources):
 
 - `about-content.jpg` - https://www.pexels.com/photo/overhead-shot-of-a-person-s-hands-typing-on-a-laptop-keyboard-6894282/
 - `about-hero.jpg` - https://ifreephoto.com/search.php?query=marroc+joins+juncadella+at&page=4
+- `blog-boq-tender.jpg` - https://www.pexels.com/photo/5915230/ (Pexels free license, added 31 Dec 2026)
+- `blog-hero.jpg` - https://www.pexels.com/photo/5921663/ (Pexels free license, added 31 Dec 2026)
+- `blog-read-takeoff.jpg` - https://www.pexels.com/photo/person-holding-white-printer-paper-5244024/ (Pexels free license, added 31 Dec 2026)
+- `blog-send-estimator.jpg` - https://www.pexels.com/photo/5904089/ (Pexels free license, added 31 Dec 2026)
 - `contact-content.jpg` - https://mindfulharmonyoasis.com/how-does-effective-task-management-contribute-to-lower-stress-levels/
 - `contact-hero.jpg` - https://renamify.frizerly.com/3298/transforming_photo_chaos_into_a_curated_digital_archive_expert_strategies_for_organizing_memories
 - `country-au-content.jpg` - https://www.pexels.com/photo/wooden-construction-of-a-house-8830259/ (Pexels free license, swapped 31 Dec 2026)
@@ -142,9 +146,35 @@ handler in `components/QuoteForm.tsx`.
 - `svc-takeoff-hero.jpg` - https://www.pexels.com/photo/person-people-building-desk-6615235/
 - `terms-content.jpg` - https://minsknews.by/v-belarusi-hotyat-zapretit-podmenu-trudovyh-pravootnoshenij-grazhdansko-pravovymi/
 - `terms-hero.jpg` - https://italystudycentre.com/how-to-study-abroad-as-a-uk-student/
+- `tool-planner.jpg` - https://www.pexels.com/photo/construction-supervisor-28196491/ (Pexels free license, added 31 Dec 2026)
+- `tools-hero.jpg` - https://www.pexels.com/photo/7654585/ (Pexels free license, added 31 Dec 2026)
 - `trade-drywall-content.jpg` - https://www.pexels.com/zh-cn/photo/6474123/
 - `trade-drywall-hero.jpg` - https://www.pexels.com/photo/a-construction-workers-working-on-the-wall-of-a-house-5493665/ (Pexels free license, swapped 31 Dec 2026)
 - `trade-electrical-content.jpg` - https://tab-contracting.com
 - `trade-electrical-hero.jpg` - https://www.pexels.com/photo/electrician-fixing-an-opened-switchboard-257736/ (Pexels free license, swapped 31 Dec 2026)
 - `trades-hub-content.jpg` - https://byggmester-tb.no/
 - `trades-hub-hero.jpg` - https://csu-koenig-nbg.de/portfolio/bauturbo-und-flaechenmobilisierung/
+
+## Tracking setup (IDs pending from John)
+
+No analytics or verification IDs are hardcoded. Set these as GitHub Actions
+repository variables (Settings - Secrets and variables - Actions - Variables)
+and pass them in the deploy workflow build step env, or set locally in
+`.env.local` for a test build:
+
+- `NEXT_PUBLIC_GTM_ID` - Google Tag Manager container ID (GTM-XXXXXXX).
+  GA4 is configured inside GTM. When unset, no GTM code renders.
+- `NEXT_PUBLIC_GSC_VERIFICATION` - Google Search Console HTML tag
+  verification content value. When unset, no verification meta renders.
+  Domain-property DNS verification at Dynadot is the alternative and needs
+  no code change.
+
+Pinterest verification and AdSense are not relevant to this estimating
+service site and are intentionally not integrated.
+
+## Redirects
+
+GitHub Pages static hosting cannot issue true 301 redirects. No URLs have
+moved so far. If a page ever moves, keep the old URL as a meta-refresh stub
+page pointing to the new URL with a canonical to the new page, and update
+internal links and the sitemap in the same batch.

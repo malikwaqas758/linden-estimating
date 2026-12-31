@@ -15,6 +15,12 @@ const trades = [
   { label: "Drywall Estimating", href: "/trades/drywall-estimating/", note: "Board, framing and finishing" },
   { label: "For Subcontractors", href: "/for/subcontractors/", note: "Overflow help when bids stack up" },
 ];
+const tools = [
+  { label: "All Tools", href: "/tools/", note: "Free planning tools, no sign-up" },
+  { label: "Scope and Deliverables Planner", href: "/tools/scope-planner/", note: "Plan deliverables before you send drawings" },
+  { label: "Blog and Guides", href: "/blog/", note: "Estimating guides from the measuring desk" },
+  { label: "Search", href: "/search/", note: "Find a service, trade or country page" },
+];
 const countries = [
   { label: "United States", href: "/us/", note: "USD, imperial units, CSI format" },
   { label: "United Kingdom", href: "/uk/", note: "GBP, metric, NRM2 measurement" },
@@ -74,6 +80,8 @@ export default function Header() {
             <Dropdown label="Countries" items={countries} />
             <div className="nav-item"><Link className="nav-link" href="/pricing/">Pricing</Link></div>
             <div className="nav-item"><Link className="nav-link" href="/samples/">Samples</Link></div>
+            <Dropdown label="Tools" items={tools} />
+            <div className="nav-item"><Link className="nav-link" href="/blog/">Blog</Link></div>
             <div className="nav-item"><Link className="nav-link" href="/about/">About</Link></div>
           </nav>
           <div className="header-cta">
@@ -97,7 +105,10 @@ export default function Header() {
             {trades.map((i) => <Link key={i.href} href={i.href} onClick={() => setOpen(false)}>{i.label}</Link>)}
             <p className="m-group">Countries</p>
             {countries.map((i) => <Link key={i.href} href={i.href} onClick={() => setOpen(false)}>{i.label}</Link>)}
+            <p className="m-group">Tools</p>
+            {tools.map((i) => <Link key={i.href} href={i.href} onClick={() => setOpen(false)}>{i.label}</Link>)}
             <p className="m-group">Company</p>
+            <Link href="/blog/" onClick={() => setOpen(false)}>Blog</Link>
             <Link href="/pricing/" onClick={() => setOpen(false)}>Pricing</Link>
             <Link href="/samples/" onClick={() => setOpen(false)}>Samples</Link>
             <Link href="/about/" onClick={() => setOpen(false)}>About</Link>

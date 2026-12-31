@@ -3,6 +3,7 @@ import { Fraunces, Inter } from "next/font/google";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import "./globals.css";
+import { GtmHead, GtmNoScript } from "@/components/Tracking";
 
 const display = Fraunces({
   subsets: ["latin"],
@@ -24,12 +25,17 @@ export const metadata: Metadata = {
   title: "Estimating Services | Linden Estimating",
   description:
     "Remote construction estimating, quantity takeoff and bill of quantities for contractors in the US, UK, Ireland, Canada and Australia. Fixed quote first.",
+  ...(process.env.NEXT_PUBLIC_GSC_VERIFICATION
+    ? { verification: { google: process.env.NEXT_PUBLIC_GSC_VERIFICATION } }
+    : {}),
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${display.variable} ${body.variable}`}>
       <body>
+        <GtmHead />
+        <GtmNoScript />
         <Header />
         <main>{children}</main>
         <Footer />
