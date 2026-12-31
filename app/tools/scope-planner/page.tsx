@@ -25,9 +25,9 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: "Scope and Deliverables Planner | Linden Estimating",
+  title: "Estimating Scope Planner | Linden Estimating",
   description:
-    "Free planner - recommended estimating deliverables, documents to send and complexity band for your project. No sign-up, runs in your browser.",
+    "Free estimating scope planner - recommended deliverables, documents to send and complexity band. No sign-up, runs in your browser.",
   alternates: { canonical: SITE + "/tools/scope-planner/" },
   openGraph: {
     title: "Estimating Scope and Deliverables Planner | Linden Estimating",
@@ -62,7 +62,7 @@ export default function ScopePlannerPage() {
       }} />
       <section className="page-hero">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className="page-hero-photo" src="/images/tool-planner.jpg" alt="Checklist clipboard beside construction plans" width={1600} height={900} fetchPriority="high" />
+        <img className="page-hero-photo" src="/images/tool-planner.jpg" alt="Estimating scope planner - checklist clipboard beside plans" width={1600} height={900} fetchPriority="high" />
         <div className="page-hero-shade" aria-hidden="true" />
         <div className="container">
           <div className="page-hero-inner">
@@ -72,7 +72,7 @@ export default function ScopePlannerPage() {
               <span aria-current="page">Scope Planner</span>
             </nav>
             <p className="kicker">Free tool</p>
-            <h1>Estimating Scope and Deliverables Planner</h1>
+            <h1>Estimating Scope Planner</h1>
             <p className="page-hero-sub">
               Five answers in, a deliverables list and sending checklist out -
               so your fixed quote request is right first time.
@@ -84,7 +84,7 @@ export default function ScopePlannerPage() {
         <div className="container">
           <ScopePlanner />
           <article className="article" style={{ marginTop: 48 }}>
-            <h2>How to use the result</h2>
+            <h2>How to use your estimating scope planner result</h2>
             <p>
               Copy the enquiry summary, attach or link your drawings, and email both
               to info@lindenestimating.com. We review the documents and reply with a

@@ -5,9 +5,9 @@ import { blogPosts } from "@/lib/blog";
 import { SITE } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Estimating Blog and Guides | Linden Estimating",
+  title: "Construction Estimating Blog | Linden Estimating",
   description:
-    "Practical estimating guides - reading a takeoff, sending drawings for a quote, and BOQ mistakes that cost tenders. Written by Linden Estimating.",
+    "Construction estimating blog - reading a takeoff, sending drawings for a quote, and BOQ mistakes that cost tenders, from Linden Estimating.",
   alternates: { canonical: SITE + "/blog/" },
   openGraph: {
     title: "Estimating Blog and Guides | Linden Estimating",
@@ -32,7 +32,7 @@ export default function BlogPage() {
       }} />
       <section className="page-hero">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className="page-hero-photo" src="/images/blog-hero.jpg" alt="Estimator writing notes beside construction drawings" width={1600} height={900} fetchPriority="high" />
+        <img className="page-hero-photo" src="/images/blog-hero.jpg" alt="Construction estimating blog - estimator writing beside drawings" width={1600} height={900} fetchPriority="high" />
         <div className="page-hero-shade" aria-hidden="true" />
         <div className="container">
           <div className="page-hero-inner">
@@ -40,9 +40,9 @@ export default function BlogPage() {
               <Link href="/">Home</Link><span className="sep"> / </span><span aria-current="page">Blog</span>
             </nav>
             <p className="kicker">Blog</p>
-            <h1>Estimating Guides from the Measuring Desk</h1>
+            <h1>Construction Estimating Blog</h1>
             <p className="page-hero-sub">
-              Practical notes on takeoffs, tender documents and getting a quote right
+              Our construction estimating blog shares practical notes on takeoffs, tender documents and getting a quote right
               first time - written by the Linden Estimating team.
             </p>
           </div>

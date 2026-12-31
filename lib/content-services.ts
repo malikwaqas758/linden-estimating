@@ -14,7 +14,7 @@ export const servicePages: PageContent[] = [
     ],
     sections: [
       {
-        heading: "What a construction estimate from us includes",
+        heading: "What our construction estimating services include",
         paragraphs: [
           "Every estimate is built from your drawings rather than a template. We measure the scope trade by trade, note the assumptions behind each quantity, and flag anything the documents leave unclear instead of quietly guessing. That way you can see exactly what is included, what is excluded and where your own judgement still needs to sit.",
         ],
@@ -119,7 +119,7 @@ export const servicePages: PageContent[] = [
     ],
     sections: [
       {
-        heading: "What is included in a takeoff",
+        heading: "What our quantity takeoff services include",
         paragraphs: [
           "A takeoff covers the measurable scope in the documents you send, organised the way you need it for pricing or ordering. Quantities are grouped by trade, floor, area or phase depending on the project, and every line carries its unit so there is no confusion between square feet, cubic yards, linear metres or each.",
         ],
@@ -216,7 +216,7 @@ export const servicePages: PageContent[] = [
     ],
     sections: [
       {
-        heading: "Estimates at different design stages",
+        heading: "Construction cost estimating services at each design stage",
         paragraphs: [
           "An early budget estimate and a tender estimate are different documents, even for the same building. Early on, quantities come from areas and key elements, with allowances for detail that does not exist yet. At tender stage, everything measurable is measured and priced item by item. We label which stage your estimate belongs to so nobody mistakes a budget for a bid.",
         ],
@@ -313,7 +313,7 @@ export const servicePages: PageContent[] = [
     ],
     sections: [
       {
-        heading: "What a bill of quantities contains",
+        heading: "What our bill of quantities services contain",
         paragraphs: [
           "The structure follows the way the work will be priced and built. Items are grouped under trade or element headings, descriptions state what is included in the rate, and units are consistent throughout. Preliminaries, provisional sums and daywork sections are included where your tender process calls for them.",
         ],
@@ -400,18 +400,18 @@ export const servicePages: PageContent[] = [
   },
   {
     slug: "/pricing/",
-    title: "Construction Estimating Cost Guide | Linden Estimating",
+    title: "How Much Does Construction Estimating Cost? | Linden",
     description:
       "How much does construction estimating cost in 2027? The price drivers explained, why we quote fixed after seeing drawings, and what is included in the fee.",
     eyebrow: "Pricing",
     h1: "How much does construction estimating cost?",
     intro: [
-      "How much construction estimating costs depends mainly on the drawings: their size, completeness and complexity, the number of trades to measure, and how soon you need the result. That is why we do not publish a single rate card. Instead, you send the documents and we confirm a fixed quote for the estimating work before anything starts.",
+      "How much does construction estimating cost? It depends mainly on the drawings: their size, completeness and complexity, the number of trades to measure, and how soon you need the result. That is why we do not publish a single rate card. Instead, you send the documents and we confirm a fixed quote for the estimating work before anything starts.",
       "This page explains the drivers behind estimating fees on a 2027 pricing basis, so you can judge a quote sensibly and avoid surprises. There are no hourly meters running in the background and no charge for asking. If the quote does not suit, you simply do not proceed.",
     ],
     sections: [
       {
-        heading: "The main drivers of estimating cost",
+        heading: "How much does construction estimating cost, and why",
         paragraphs: [
           "Two projects with the same floor area can take very different amounts of measuring. A repetitive warehouse frame is quick work. A refurbishment with phased areas, existing conditions and half a dozen drawing revisions is not. The quote reflects the actual documents, not a guess based on project value.",
         ],
@@ -511,7 +511,7 @@ export const servicePages: PageContent[] = [
     ],
     sections: [
       {
-        heading: "What a sample pack contains",
+        heading: "What a sample takeoff pack contains",
         paragraphs: [
           "The pack mirrors a real delivery in miniature, so you can see how each part fits together. Quantities are grouped by trade with units on every line, priced items show their rate basis, and the summary collects totals with exclusions and assumptions stated rather than implied.",
         ],
@@ -608,7 +608,7 @@ export const servicePages: PageContent[] = [
     ],
     sections: [
       {
-        heading: "What to send for an accurate quote",
+        heading: "What to send for a fixed price estimating quote",
         paragraphs: [
           "The more complete the information, the more accurate and keener the quote. Drawings are the essential item; everything else on this list helps us scope the work without padding for unknowns. If something is not available yet, send what you have and note what is still to come.",
         ],

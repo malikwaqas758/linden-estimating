@@ -38,7 +38,7 @@ const homeMeta: PageContent = {
   slug: "/",
   title: "Estimating Services for Contractors | Linden Estimating",
   description:
-    "Remote construction estimating, quantity takeoff and BOQ services for the US, UK, Ireland, Canada and Australia. Fixed quote before work starts.",
+    "Estimating services for contractors in the US, UK, Ireland, Canada and Australia - takeoff, BOQ and cost estimating, fixed quote first.",
   eyebrow: "",
   h1: "",
   intro: [],
@@ -145,7 +145,7 @@ export default function HomePage() {
 
       <section className="hero">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className="hero-photo" src="/images/home-hero.jpg" alt="Estimators reviewing construction drawings together" width={1920} height={1080} fetchPriority="high" />
+        <img className="hero-photo" src="/images/home-hero.jpg" alt="Estimating services team reviewing construction drawings together" width={1920} height={1080} fetchPriority="high" />
         <div className="hero-shade" aria-hidden="true" />
         <div className="container">
           <div className="hero-inner">

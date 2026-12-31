@@ -6,11 +6,11 @@ import { SITE } from "@/lib/seo";
 export const metadata: Metadata = {
   title: "Free Estimating Tools | Linden Estimating",
   description:
-    "Free tools from Linden Estimating - plan estimating scope and deliverables before you send drawings for a fixed quote.",
+    "Free estimating tools from Linden Estimating - plan scope and deliverables before you send drawings for a fixed quote.",
   alternates: { canonical: SITE + "/tools/" },
   openGraph: {
     title: "Free Estimating Tools | Linden Estimating",
-    description: "Plan estimating scope and deliverables before you send drawings.",
+    description: "Free estimating tools to plan scope and deliverables before you send drawings.",
     url: SITE + "/tools/",
     siteName: "Linden Estimating",
     type: "website",
@@ -31,7 +31,7 @@ export default function ToolsPage() {
       }} />
       <section className="page-hero">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className="page-hero-photo" src="/images/tools-hero.jpg" alt="Calculator and drawings on a planning desk" width={1600} height={900} fetchPriority="high" />
+        <img className="page-hero-photo" src="/images/tools-hero.jpg" alt="Estimating tools - calculator and drawings on a planning desk" width={1600} height={900} fetchPriority="high" />
         <div className="page-hero-shade" aria-hidden="true" />
         <div className="container">
           <div className="page-hero-inner">
@@ -68,7 +68,7 @@ export default function ToolsPage() {
             </article>
           </div>
           <article className="article" style={{ marginTop: 44 }}>
-            <h2>Why we built a planner instead of a price calculator</h2>
+            <h2>Estimating tools built for scope, not guesswork</h2>
             <p>
               Estimating fees depend on the actual documents - drawing quality,
               completeness, trades and deadline. A calculator that invents a price

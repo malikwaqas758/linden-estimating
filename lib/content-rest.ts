@@ -4,7 +4,7 @@ export const restPages: PageContent[] = [
   {
     slug: "/trades/",
     title: "Trade Estimating Services | Linden Estimating",
-    description: "Single-trade takeoff and estimating for subcontractors and builders. Electrical and drywall pages live now, other trades quoted on request.",
+    description: "Trade estimating services for subcontractors and builders - single-trade takeoff, electrical and drywall live now, other trades on request.",
     eyebrow: "Trades",
     h1: "Trade Estimating Services",
     intro: [
@@ -13,7 +13,7 @@ export const restPages: PageContent[] = [
     ],
     sections: [
       {
-        heading: "How single-trade takeoff works",
+        heading: "How our trade estimating services work",
         paragraphs: [
           "A single-trade takeoff isolates one package from a larger drawing set. You get the items your crew will supply, install or finish, measured in the units you price in - device counts, board area, linear runs and the small items easy to miss on a busy bid day.",
           "We read drawings, specification and addenda together, then measure against that full set. Where documents conflict or a detail is missing, we note the assumption in writing rather than guessing, so you can clarify, allow for or exclude that item.",
@@ -113,7 +113,7 @@ export const restPages: PageContent[] = [
   {
     slug: "/trades/electrical-estimating/",
     title: "Electrical Estimating Services | Linden Estimating",
-    description: "Electrical takeoff for devices, fixtures, conduit, wire, panels and switchgear, with clear low-voltage clarifications. Request a fixed quote.",
+    description: "Electrical estimating services for devices, conduit, wire, panels and switchgear, with clear low-voltage clarifications. Fixed quote first.",
     eyebrow: "Trades - Electrical",
     h1: "Electrical Estimating Services",
     intro: [
@@ -122,7 +122,7 @@ export const restPages: PageContent[] = [
     ],
     sections: [
       {
-        heading: "What an electrical takeoff includes",
+        heading: "What our electrical estimating services include",
         paragraphs: [
           "A complete electrical takeoff follows the power, lighting and distribution on the drawings - counting devices and fixtures, measuring conduit and wire, and listing panels and switchgear as scheduled. Grouping by floor, area or system makes checking and pricing easier.",
           "We measure from the full set - plans, risers, schedules and specification together - because a device on a plan often depends on a note in the specification. Where the documents disagree, we flag it rather than quietly choosing one version, so your bid can carry a clarification.",
@@ -213,7 +213,7 @@ export const restPages: PageContent[] = [
   {
     slug: "/trades/drywall-estimating/",
     title: "Drywall Estimating Services | Linden Estimating",
-    description: "Drywall takeoff for board, studs, track, insulation, ceilings and finishing levels, with waste explained clearly. Request a fixed quote.",
+    description: "Drywall estimating for board, studs, track, insulation, ceilings and finishing levels, with waste explained clearly. Fixed quote first.",
     eyebrow: "Trades - Drywall",
     h1: "Drywall Estimating Services",
     intro: [
@@ -222,7 +222,7 @@ export const restPages: PageContent[] = [
     ],
     sections: [
       {
-        heading: "What a drywall takeoff includes",
+        heading: "What drywall estimating includes",
         paragraphs: [
           "A drywall takeoff breaks partitions and ceilings into board area, framing, insulation and finishing. Measuring by wall type matters - a single-layer partition and a rated double-layer wall may look similar on plan but price very differently.",
           "We read floor plans, reflected ceiling plans, wall type schedules and the specification together. Heights, layers, board type and framing gauge often live in the schedule rather than on the plan, and missing one of those details can move a price more than a small measuring difference ever will.",
@@ -314,7 +314,7 @@ export const restPages: PageContent[] = [
   {
     slug: "/for/subcontractors/",
     title: "Estimating Services for Subcontractors | Linden",
-    description: "Overflow estimating help for subcontractors - bid more work, catch scope gaps, and meet deadlines with measured quantities and clear exclusions.",
+    description: "Estimating services for subcontractors - overflow takeoff help to bid more work, catch scope gaps and meet deadlines. Fixed quote first.",
     eyebrow: "For Subcontractors",
     h1: "Estimating Services for Subcontractors",
     intro: [
@@ -323,7 +323,7 @@ export const restPages: PageContent[] = [
     ],
     sections: [
       {
-        heading: "Bid more work without hiring an estimator",
+        heading: "Estimating services for subcontractors, without a new hire",
         paragraphs: [
           "Subcontractors lose work two ways - jobs never bid for lack of measuring time, and rushed bids priced wrong. Overflow help tackles both, while pricing and client relationships stay with you.",
           "When invitations cluster - three deadlines in one week - turning work away lets competitors build the relationships instead. Sending measuring out keeps you in the conversation on jobs you want.",
@@ -411,8 +411,8 @@ export const restPages: PageContent[] = [
   },
   {
     slug: "/guides/takeoff-vs-estimate-vs-boq/",
-    title: "Takeoff vs Estimate vs BOQ Explained | Linden",
-    description: "Quantity takeoff vs estimate vs bill of quantities explained with a comparison table and a simple worked example, so you order the right document.",
+    title: "Quantity Takeoff vs Estimate vs BOQ | Linden",
+    description: "Quantity takeoff vs estimate vs BOQ explained with a comparison table and worked example, so you order the right document first time.",
     eyebrow: "Guide",
     h1: "Quantity Takeoff vs Estimate vs BOQ",
     intro: [
@@ -448,7 +448,7 @@ export const restPages: PageContent[] = [
         ],
       },
       {
-        heading: "The three compared side by side",
+        heading: "Quantity takeoff vs estimate vs BOQ, side by side",
         paragraphs: [
           "Each step builds on the one before - a weak takeoff undermines both estimate and BOQ, which is why careful measuring from the full document set matters.",
         ],
@@ -517,16 +517,16 @@ export const restPages: PageContent[] = [
   {
     slug: "/about/",
     title: "About Linden Estimating | Remote Estimating Service",
-    description: "Linden Estimating is a remote construction estimating service for the US, UK, Canada, Australia and Ireland. How we work and what we stand for.",
+    description: "About Linden Estimating - a remote estimating service for the US, UK, Canada, Australia and Ireland. How we work and what we stand for.",
     eyebrow: "About",
     h1: "About Linden Estimating",
     intro: [
-      "Linden Estimating is a remote construction estimating service. We measure quantities, prepare estimates and build bills of quantities from your drawings and specification, for clients in the US, UK, Canada, Australia and Ireland - without the overhead of a permanent estimating department.",
+      "About Linden Estimating: we are a remote construction estimating service. We measure quantities, prepare estimates and build bills of quantities from your drawings and specification, for clients in the US, UK, Canada, Australia and Ireland - without the overhead of a permanent estimating department.",
       "We keep the offer simple and honest. You send documents, we confirm scope and a fixed price in writing, we measure carefully, and you receive quantities with assumptions and exclusions stated plainly. No inflated claims, no borrowed credentials - just estimating work you can check.",
     ],
     sections: [
       {
-        heading: "A remote service, built around documents",
+        heading: "About Linden Estimating, a remote estimating service",
         paragraphs: [
           "Estimating is document work, and documents travel well. Drawings, specifications and addenda arrive by email or file link, questions are settled in writing, and the finished takeoff or estimate returns in a format you can open, check and price from. Working remotely keeps costs lean and lets us serve several English-speaking markets from one desk.",
           "Remote does not mean distant. You will know what we are measuring, what we have assumed and what we have excluded, because all of it is written down with the job. If a detail is unclear, we ask rather than guess, and the answer becomes part of the record for that project.",
@@ -602,12 +602,12 @@ export const restPages: PageContent[] = [
     eyebrow: "Contact",
     h1: "Contact Linden Estimating",
     intro: [
-      "The fastest way to reach us is email - info@lindenestimating.com. Send your drawings or a link to them, tell us what you need measured or estimated, and we will reply with a fixed quote and agreed scope in writing.",
+      "Contact Linden Estimating by email - it is the fastest way to reach us - info@lindenestimating.com. Send your drawings or a link to them, tell us what you need measured or estimated, and we will reply with a fixed quote and agreed scope in writing.",
       "We are a remote service working for clients in the US, UK, Canada, Australia and Ireland, so email suits the work - documents, questions and finished takeoffs all travel the same way, with a written record at every step.",
     ],
     sections: [
       {
-        heading: "What to include in your first message",
+        heading: "Contact Linden Estimating with these details",
         paragraphs: [
           "A good first message lets us quote without a round of follow-up questions. The essentials are the document set, the scope you want covered, and the date you need the work by. Everything else is helpful detail rather than a requirement.",
           "If the drawings are too large to attach, send a download link and make sure it opens without a password, or tell us how you would like to share them. If the set is partial, say so - we can quote for what exists and list what is missing.",
@@ -678,15 +678,15 @@ export const restPages: PageContent[] = [
   {
     slug: "/privacy-policy/",
     title: "Privacy Policy | Linden Estimating",
-    description: "How Linden Estimating handles email enquiries, project drawings and website data. No selling of data, minimal cookies, confidential documents.",
+    description: "Privacy policy for Linden Estimating - email enquiries, project drawings and website data. No selling of data, confidential documents.",
     eyebrow: "Legal",
     h1: "Privacy Policy",
     intro: [
-      "This policy explains, in plain language, what information Linden Estimating collects through this website and by email, how it is used, and the choices you have. We keep data collection to the minimum needed to answer enquiries and carry out estimating work.",
+      "This privacy policy explains, in plain language, what information Linden Estimating collects through this website and by email, how it is used, and the choices you have. We keep data collection to the minimum needed to answer enquiries and carry out estimating work.",
     ],
     sections: [
       {
-        heading: "Information you send us",
+        heading: "Privacy policy - information you send us",
         paragraphs: [
           "When you email info@lindenestimating.com or send drawings for a quote, we receive your name, email address, message and any documents you attach or link to. We use that information only to reply to your enquiry, prepare a quote, and carry out work you approve.",
           "Project drawings and specifications are treated as confidential. They are used solely for your quote and your estimating work, are not shared with other clients, and are not used for marketing. If you would like documents deleted after a job, ask us and we will confirm deletion.",
@@ -755,15 +755,15 @@ export const restPages: PageContent[] = [
   {
     slug: "/terms/",
     title: "Terms of Service | Linden Estimating",
-    description: "Plain-language terms for Linden Estimating - fixed written quotes, estimates as opinions, client checks before bidding, and payment per quote.",
+    description: "Terms of service for Linden Estimating - fixed written quotes, estimates as opinions, client checks before bidding, payment per quote.",
     eyebrow: "Legal",
     h1: "Terms of Service",
     intro: [
-      "These terms describe how Linden Estimating works with clients, in plain language. The specific scope, price and timing for each job are agreed in writing in the quote for that job, and that written quote governs the work it covers.",
+      "These terms of service describe how Linden Estimating works with clients, in plain language. The specific scope, price and timing for each job are agreed in writing in the quote for that job, and that written quote governs the work it covers.",
     ],
     sections: [
       {
-        heading: "Quotes fixed in writing before work",
+        heading: "Terms of service - quotes fixed in writing first",
         paragraphs: [
           "Every job begins with a fixed quote in writing, based on the documents and scope you provide. The quote states what is included, what is excluded and the price. Work starts only after you approve the quote, and changes to scope after approval are agreed in writing before extra work is done.",
           "If documents change materially after quoting - new addenda, revised drawings or added scope - we will tell you before proceeding and agree any change to price or timing in writing. You will not be charged for work you have not approved.",

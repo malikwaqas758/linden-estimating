@@ -5,7 +5,7 @@ export const extraPages: PageContent[] = [
     slug: "/disclaimer/",
     title: "Disclaimer | Linden Estimating",
     description:
-      "Estimates are opinions based on documents provided, not guarantees of final cost. Check quantities, assumptions and exclusions before bidding.",
+      "Disclaimer - estimates are opinions based on documents provided, not final cost guarantees. Check assumptions and exclusions before bidding.",
     eyebrow: "Legal",
     h1: "Disclaimer",
     intro: [
@@ -61,7 +61,7 @@ export const extraPages: PageContent[] = [
     slug: "/cookie-policy/",
     title: "Cookie Policy | Linden Estimating",
     description:
-      "Linden Estimating keeps cookies minimal - no advertising profiles, no selling data. What cookies may be used and how to control them.",
+      "Cookie policy - Linden Estimating keeps cookies minimal, no advertising profiles. What cookies may be used and how to control them.",
     eyebrow: "Legal",
     h1: "Cookie Policy",
     intro: [
@@ -75,7 +75,7 @@ export const extraPages: PageContent[] = [
         ],
       },
       {
-        heading: "Cookies on this site",
+        heading: "Cookie policy - cookies on this site",
         paragraphs: [
           "This is a static website with no accounts and no checkout, so essential cookies are minimal. Our hosting provider may use technical cookies or logs for security and reliability, as is standard for websites.",
           "If analytics tools are enabled, they are used only to understand general visitor numbers and page performance - which pages are read, not who reads them. Analytics cookies, where used, are not used to identify individuals or to target advertising. If our use of cookies changes, this page and our privacy policy will be updated to say so plainly.",

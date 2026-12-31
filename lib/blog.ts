@@ -21,20 +21,20 @@ export const blogPosts: BlogPost[] = [
     slug: "/blog/how-to-read-a-quantity-takeoff/",
     title: "How to Read a Quantity Takeoff | Linden Estimating",
     description:
-      "How to check a quantity takeoff line by line - marked plans, units, waste, assumptions and the five questions to ask before you price a bid.",
+      "How to read a quantity takeoff line by line - marked plans, units, waste, assumptions and five questions to ask before pricing.",
     h1: "How to Read a Quantity Takeoff Before You Price It",
     date: "2026-12-31",
     readingTime: "6 min read",
     category: "Guides",
     image: "/images/blog-read-takeoff.jpg",
-    imageAlt: "Marked construction plans beside an estimate spreadsheet",
+    imageAlt: "How to read a quantity takeoff - marked plans and spreadsheet",
     intro: [
-      "A quantity takeoff is only useful if you can check it. The spreadsheet total is the least important part - what matters is whether every quantity traces back to a drawing, a unit you price in, and an assumption you agree with. This guide walks through the order we recommend reading a takeoff in, so a mistake is caught at your desk rather than on site.",
+      "Learning how to read a quantity takeoff starts with one idea: it is only useful if you can check it. The spreadsheet total is the least important part - what matters is whether every quantity traces back to a drawing, a unit you price in, and an assumption you agree with. This guide walks through the order we recommend reading a takeoff in, so a mistake is caught at your desk rather than on site.",
       "You do not need estimating software to do this check. You need the marked plans, the quantity sheet, and about twenty focused minutes on the lines that carry the most money.",
     ],
     sections: [
       {
-        heading: "Start with the marked plans, not the spreadsheet",
+        heading: "How to read a quantity takeoff from the marked plans",
         paragraphs: [
           "Open the marked-up drawings first and flick through every sheet. Colour should show what was measured - walls, floors, ceilings, counts - with nothing large left blank. A blank area on a marked plan is either an exclusion or an oversight, and you want to know which before pricing.",
           "Then pick three quantities at random and find them on the plans. If you can locate each one quickly, the takeoff is auditable. If you cannot, ask for the markup reference before you rely on the numbers.",
@@ -107,20 +107,20 @@ export const blogPosts: BlogPost[] = [
     slug: "/blog/what-to-send-an-estimator/",
     title: "What to Send an Estimator for a Quote | Linden",
     description:
-      "The drawing set, scope notes and deadline details an estimator needs to quote a fixed fee first time - and what slows a quote down.",
+      "What to send an estimator for a fixed quote - drawing set, scope notes and deadline details, and what slows a quote down.",
     h1: "What to Send an Estimator So the Quote Comes Back Right",
     date: "2026-12-31",
     readingTime: "5 min read",
     category: "Guides",
     image: "/images/blog-send-estimator.jpg",
-    imageAlt: "Sending project drawings from a laptop at a desk",
+    imageAlt: "What to send an estimator - drawings sent from a laptop",
     intro: [
-      "Most slow quotes are slow for one reason - the estimator is missing a document or guessing at scope. Send the right pack first time and the fixed fee comes back faster, with fewer assumptions and a scope that matches the bid you actually have to submit.",
+      "Knowing what to send an estimator prevents most slow quotes, which are slow for one reason - the estimator is missing a document or guessing at scope. Send the right pack first time and the fixed fee comes back faster, with fewer assumptions and a scope that matches the bid you actually have to submit.",
       "Here is the pack we ask for, why each piece matters, and the three omissions that cause most of the back-and-forth.",
     ],
     sections: [
       {
-        heading: "The drawing set, complete and current",
+        heading: "What to send an estimator - the complete drawing set",
         paragraphs: [
           "Send the full PDF set you are bidding from, including architectural, structural and services sheets for your trade, plus addenda. Partial sets force assumptions, and assumptions written around missing sheets rarely match the final design.",
           "If the set is large, a download link is fine - just make sure it opens without a password or an access request. Tell us the revision or issue date in your message so we can confirm we measured the same documents you priced from.",
@@ -181,20 +181,20 @@ export const blogPosts: BlogPost[] = [
     slug: "/blog/boq-mistakes-that-cost-tenders/",
     title: "BOQ Mistakes That Cost Tenders | Linden Estimating",
     description:
-      "Common bill of quantities errors that distort tender comparisons - provisional sums, missing preliminaries, unit traps and unpriced items.",
+      "BOQ mistakes that distort tender comparisons - provisional sums, missing preliminaries, unit traps and unpriced items explained.",
     h1: "Bill of Quantities Mistakes That Quietly Cost Tenders",
     date: "2026-12-31",
     readingTime: "6 min read",
     category: "Tendering",
     image: "/images/blog-boq-tender.jpg",
-    imageAlt: "Tender documents and calculator on a desk",
+    imageAlt: "BOQ mistakes - tender documents and calculator on a desk",
     intro: [
-      "A bill of quantities exists to make tenders comparable - every bidder prices the same measured work, so the lowest compliant price means something. Small BOQ errors break that comparison quietly: one bidder allows for an item, another misses it, and the tender result turns on a mistake rather than a price.",
+      "A bill of quantities exists to make tenders comparable - every bidder prices the same measured work, so the lowest compliant price means something. Small BOQ mistakes break that comparison quietly: one bidder allows for an item, another misses it, and the tender result turns on a mistake rather than a price.",
       "These are the errors we look for first when preparing or checking a BOQ, whether it will be priced in the UK to NRM2, in Ireland to ARM, or in Australia to ASMM and ANZSMM.",
     ],
     sections: [
       {
-        heading: "Provisional sums nobody can compare",
+        heading: "BOQ mistakes - provisional sums nobody can compare",
         paragraphs: [
           "Provisional sums are legitimate for genuinely undefined work, but they are often used to park items that could have been measured. The problem is comparison: if every bidder carries the same provisional sum, the tender tells you nothing about who prices that work best, and the final account absorbs the difference later.",
           "Where work can be described and measured, measure it. Keep provisional sums for true unknowns, define what each sum covers, and state how it will be adjusted - otherwise the sum becomes a negotiation waiting to happen.",

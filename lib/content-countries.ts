@@ -5,7 +5,7 @@ export const countryPages: PageContent[] = [
     slug: "/us/",
     title: "Construction Estimating Services USA | Linden",
     description:
-      "Remote construction estimating services for US contractors. CSI based takeoffs in SF, LF and CY, marked plans and bid ready Excel files in USD.",
+      "Construction estimating services USA for contractors - CSI takeoffs in SF, LF and CY, marked plans and bid-ready Excel files priced in USD.",
     eyebrow: "United States",
     h1: "Construction Estimating Services in the USA",
     intro: [
@@ -14,7 +14,7 @@ export const countryPages: PageContent[] = [
     ],
     sections: [
       {
-        heading: "How we estimate for US projects",
+        heading: "Construction estimating services USA, measured to CSI",
         paragraphs: [
           "American bid sets have their own language, and we work in it. Quantities are organized by CSI division where that helps your bid form, with assemblies broken out by trade so concrete, framing, drywall or finishes can go straight to the person pricing that package. Units stay imperial, because that is how your suppliers quote and your crews build.",
           "Allowances, alternates and unit prices are labeled as such. Anything unclear is listed as a question or assumption instead of being buried in a lump sum, giving you a clean basis for bid review and scope calls.",
@@ -98,16 +98,16 @@ export const countryPages: PageContent[] = [
     slug: "/uk/",
     title: "Estimating Services UK | Linden Estimating",
     description:
-      "Remote estimating services for UK builders and subcontractors. Metric BOQs measured to NRM2, tender pricing in GBP with VAT shown separately.",
+      "Estimating services UK for builders and subcontractors - metric BOQs measured to NRM2, tender pricing in GBP with VAT shown separately.",
     eyebrow: "United Kingdom",
     h1: "Estimating Services in the UK",
     intro: [
-      "We provide remote building estimating services for builders, subcontractors and developers across the United Kingdom, measuring from your drawings and returning a priced bill of quantities or tender summary in pounds sterling. Quantities are metric, labour and materials are separated where it helps, and VAT stays out of the build cost unless shown as its own line.",
+      "Our estimating services UK-wide support builders, subcontractors and developers across the United Kingdom, measuring from your drawings and returning a priced bill of quantities or tender summary in pounds sterling. Quantities are metric, labour and materials are separated where it helps, and VAT stays out of the build cost unless shown as its own line.",
       "We work remotely rather than from a UK office, and we are open about that. You get a careful measure, an audit trail back to the drawings, and a file you can adjust before tender. That suits contractors pricing several tenders at once and smaller builders without a full time estimator.",
     ],
     sections: [
       {
-        heading: "Measured the UK way, to NRM2",
+        heading: "Estimating services UK, measured the NRM2 way",
         paragraphs: [
           "UK tender documents expect a recognisable structure, so we measure in line with NRM2 principles where a formal bill is required. Groundworks, substructure, frame, envelope, finishes and services stay distinct, while provisional sums, prime cost sums and dayworks are identified rather than hidden in measured rates.",
           "On work under a JCT form or similar contract, preliminaries can sit in their own section and attendance items can be allowed separately. Anything the drawings leave unresolved becomes a tender query or a stated assumption, keeping your submission honest.",
@@ -191,16 +191,16 @@ export const countryPages: PageContent[] = [
     slug: "/ie/",
     title: "Estimating Services Ireland | Linden Estimating",
     description:
-      "Remote tender estimating for Irish contractors. Metric BOQs measured under ARM rules, priced in euro for private and eTenders public work.",
+      "Estimating services Ireland for tender work - metric BOQs under ARM rules, priced in euro for private and eTenders public projects.",
     eyebrow: "Ireland",
     h1: "Estimating Services in Ireland",
     intro: [
-      "We provide remote estimating and tender pricing for contractors, subcontractors and developers in Ireland, measuring from your drawings and specifications and returning a priced bill of quantities in euro. Quantities are metric, work is organised as an Irish quantity surveyor expects, and assumptions are written down rather than discovered after tender close.",
+      "Our estimating services Ireland-wide support contractors, subcontractors and developers in Ireland, measuring from your drawings and specifications and returning a priced bill of quantities in euro. Quantities are metric, work is organised as an Irish quantity surveyor expects, and assumptions are written down rather than discovered after tender close.",
       "We are not based in Ireland and do not pretend otherwise. We work digitally with firms needing measuring capacity at tender stage - a main contractor on public works, a subcontractor on one package, or a developer testing viability. Scope and timing are agreed in writing first.",
     ],
     sections: [
       {
-        heading: "Measurement under the Irish ARM rules",
+        heading: "Estimating services Ireland, measured under ARM rules",
         paragraphs: [
           "Irish bills follow the Agreed Rules of Measurement, with ARM5 the current edition on many projects, and we measure with that framework where a formal bill is required. Items are described so labour, materials and plant can be priced properly, running from preliminaries and groundworks to finishes and external works.",
           "That discipline matters because the bill is often the document everyone returns to when variations are valued. A clear description, correct unit and quantity tied to a marked drawing make those conversations easier. On thin information we suggest an elemental approach and state its limits honestly.",
@@ -284,7 +284,7 @@ export const countryPages: PageContent[] = [
     slug: "/ca/",
     title: "Estimating Service Canada | Linden Estimating",
     description:
-      "Remote estimating service for Canadian contractors. ICI and multi-unit takeoffs in CAD, metric and imperial drawings handled, GST and HST excluded.",
+      "Estimating service Canada for ICI and multi-unit work - takeoffs in CAD, metric and imperial drawings handled, GST and HST excluded.",
     eyebrow: "Canada",
     h1: "Estimating Services in Canada",
     intro: [
@@ -293,7 +293,7 @@ export const countryPages: PageContent[] = [
     ],
     sections: [
       {
-        heading: "Built around Canadian project types",
+        heading: "Estimating service Canada, built around your project type",
         paragraphs: [
           "Much of our Canadian work is ICI - industrial, commercial and institutional projects such as warehouses, fit outs, schools, healthcare and municipal buildings - alongside multi-unit residential, from townhouses to mid rise apartments. These jobs bring long drawing sets, several consultants and bid forms split into divisions and separate prices.",
           "We organise quantities to match, so concrete, steel, envelope, interiors or site work can lift straight into a bid form or go to a trade for pricing. Where documents include French alongside English, we flag anything where versions appear to differ rather than guess at intent.",
@@ -375,18 +375,18 @@ export const countryPages: PageContent[] = [
   },
   {
     slug: "/au/",
-    title: "Estimating Services Australia | Linden Estimating",
+    title: "Estimating Australia - Services | Linden Estimating",
     description:
-      "Remote estimating for Australian builders and subcontractors. Metric BOQs in AUD measured to ASMM and ANZSMM principles, GST shown separately.",
+      "Estimating Australia-wide for builders - metric BOQs in AUD measured to ASMM and ANZSMM principles, GST shown separately, fixed quote first.",
     eyebrow: "Australia",
     h1: "Estimating Services in Australia",
     intro: [
-      "We provide remote estimating for builders, subcontractors and developers across Australia, measuring from your plans and specifications and returning a priced bill of quantities or trade takeoff in Australian dollars. Quantities are metric, labour and materials are separated where it helps, and GST sits outside the build cost unless shown as its own line.",
+      "Estimating Australia-wide for builders, subcontractors and developers is what we provide remotely, measuring from your plans and specifications and returning a priced bill of quantities or trade takeoff in Australian dollars. Quantities are metric, labour and materials are separated where it helps, and GST sits outside the build cost unless shown as its own line.",
       "We work remotely and claim no Australian office. We offer careful measuring capacity when deadlines stack up - a residential builder pricing a custom home, a commercial builder tendering a fit out, or a subcontractor needing a defensible trade quantity. Scope and timing are agreed in writing first.",
     ],
     sections: [
       {
-        heading: "Measured to Australian standards",
+        heading: "Estimating Australia-wide, measured to ASMM and ANZSMM",
         paragraphs: [
           "Australian bills are traditionally measured in line with the Australian Standard Method of Measurement, with the Australia and New Zealand Standard Method of Measurement used on many projects. We follow ASMM and ANZSMM principles where a formal BOQ is required, with trade sections in the order local builders and quantity surveyors expect.",
           "At feasibility stage, published guides such as Rawlinsons can sanity check rates and elemental costs, and we can reference that benchmark where it helps. A guide rate never replaces measuring your design, so estimates are built from your plans, with any benchmark clearly labelled as a cross check.",
